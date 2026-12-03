@@ -137,8 +137,8 @@ h1.pt{font-size:40px;font-weight:900;line-height:1.3;letter-spacing:0;margin:6px
 .first-page .card:first-child .body{padding:18px 22px 20px}
 .first-page .card:first-child h3{font-size:clamp(24px,3.4vw,36px);-webkit-line-clamp:2}
 .first-page .card:first-child .snip{font-size:15.5px;-webkit-line-clamp:2}
-.card .tag:before{content:"🍽 ";font-size:11px}
-.card .meta:before{content:"⏱ 25 دقيقة";color:var(--ac);font-weight:800;font-size:11.5px}
+
+.card .meta:before{content:"وصفة";color:var(--ac);font-weight:800;font-size:11.5px;border:1px solid currentColor;border-radius:999px;padding:1px 10px}
 .card .meta .more{background:var(--ac);color:#fff;padding:4px 13px;border-radius:999px}
 h1.pt{font-size:clamp(28px,4vw,42px)}
 .post-body h2{font-size:1.45em;color:var(--ac)}
