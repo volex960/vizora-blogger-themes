@@ -263,7 +263,30 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
   .sidebar{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-  ]]></b:skin>
+  
+/* --- default Blogger widgets (search / archive / profile) --- */
+.sidebar .widget .widget-content{font-size:14.6px;color:var(--ink-soft)}
+.sidebar .widget ul{list-style:none;margin:0;padding:0}
+.sidebar .widget li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14.6px}
+.sidebar .widget li:last-child{border-bottom:0;padding-bottom:0}
+.sidebar .widget li a{color:var(--ink);font-weight:600}
+.sidebar .widget li a:hover{color:var(--accent)}
+.sidebar .widget select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);font-family:inherit;font-size:14.5px}
+.sidebar .widget input[type='text'],.sidebar .widget input[type='search']{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:14.5px}
+.sidebar .widget input[type='submit']{margin-top:8px;padding:9px 16px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;font-family:inherit;cursor:pointer}
+.sidebar .Profile .profile-img{float:none;margin:0 0 10px}
+.sidebar .Profile .profile-img img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.sidebar .Profile .profile-textblock{font-size:14.4px;color:var(--muted);line-height:1.75}
+.sidebar .widget.newsletter{background:var(--ink);border-color:transparent}
+.sidebar .widget.newsletter h2{color:var(--paper);border-bottom-color:rgba(255,255,255,.18)}
+.sidebar .widget.newsletter p{color:rgba(255,255,255,.78)}
+/* widgets left over from an older theme layout must not sit in the article column */
+#main > .widget:not(.Blog):not(.HTML){display:none}
+#PopularPosts1:has(.widget-content > [role='feed']:empty){display:none}
+
+/* posts without a featured image should not leave an empty frame */
+.hero-item figure:not(:has(img)),.hero-main figure:not(:has(img)),.card figure:not(:has(img)){display:none}
+]]></b:skin>
 </head>
 <body class='nashra'>
 <div class='progress' id='progress'></div>
@@ -528,9 +551,12 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
             <button data-ar='اشترك' data-en='Join' type='submit'>اشترك</button>
           </form>
         </div>
-        <b:section class='sidebar-widgets' id='sidebar' showaddelement='yes'>
+        <b:section class='sidebar-widgets' id='sidebar-right-1' showaddelement='yes'>
           <b:widget id='PopularPosts1' locked='false' title='الأكثر قراءة' type='PopularPosts'/>
           <b:widget id='Label1' locked='false' title='الأقسام' type='Label'/>
+          <b:widget id='BlogSearch1' locked='false' title='بحث' type='BlogSearch'/>
+          <b:widget id='BlogArchive1' locked='false' title='الأرشيف' type='BlogArchive'/>
+          <b:widget id='Profile1' locked='false' title='من أنا' type='Profile'/>
         </b:section>
       </aside>
     </div>
@@ -549,7 +575,7 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
       </div>
       <div>
         <h3 data-ar='روابط' data-en='Links'>روابط</h3>
-        <b:section class='footer-links' id='footerlinks' maxwidgets='1' showaddelement='no'>
+        <b:section class='footer-links' id='footer-1' maxwidgets='1' showaddelement='no'>
           <b:widget id='PageList2' locked='false' title='' type='PageList'/>
         </b:section>
       </div>

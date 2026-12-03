@@ -212,7 +212,22 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
   .chips .wrap{min-height:48px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-  ]]></b:skin>
+  
+/* --- default Blogger widgets (search / archive / profile) --- */
+.sidebar .widget .widget-content{font-size:14px;color:var(--dim)}
+.sidebar .widget select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);color:var(--text);font-family:inherit;font-size:14px}
+.sidebar .widget input[type='text'],.sidebar .widget input[type='search']{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2);color:var(--text);font-family:inherit;font-size:14px}
+.sidebar .widget input[type='submit']{margin-top:8px;padding:9px 16px;border:1px solid rgba(34,211,238,.45);border-radius:10px;background:rgba(34,211,238,.12);color:var(--cyan);font-weight:800;font-family:inherit;cursor:pointer}
+.sidebar .Profile .profile-img{float:none;margin:0 0 10px}
+.sidebar .Profile .profile-img img{width:62px;height:62px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+.sidebar .Profile .profile-textblock{font-size:13.6px;color:var(--dim);line-height:1.8}
+/* widgets left over from an older theme layout must not sit in the article column */
+#main > .widget:not(.Blog):not(.HTML){display:none}
+#PopularPosts1:has(.widget-content > [role='feed']:empty){display:none}
+
+/* posts without a featured image should not leave an empty frame */
+.hero-item figure:not(:has(img)),.hero-main figure:not(:has(img)),.card figure:not(:has(img)){display:none}
+]]></b:skin>
 </head>
 <body class='le3ba'>
 <header class='site-head'>
@@ -451,9 +466,12 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
             <span data-ar='ابدأ اللعب' data-en='Start playing'>ابدأ اللعب</span>
           </a>
         </div>
-        <b:section class='sidebar-widgets' id='sidebar' showaddelement='yes'>
+        <b:section class='sidebar-widgets' id='sidebar-right-1' showaddelement='yes'>
           <b:widget id='PopularPosts1' locked='false' title='الأكثر لعبًا' type='PopularPosts'/>
           <b:widget id='Label1' locked='false' title='التصنيفات' type='Label'/>
+          <b:widget id='BlogSearch1' locked='false' title='بحث' type='BlogSearch'/>
+          <b:widget id='BlogArchive1' locked='false' title='الأرشيف' type='BlogArchive'/>
+          <b:widget id='Profile1' locked='false' title='من أنا' type='Profile'/>
         </b:section>
       </aside>
     </div>
@@ -469,7 +487,7 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
       </div>
       <div>
         <h3 data-ar='روابط' data-en='Links'>روابط</h3>
-        <b:section class='footer-links' id='footerlinks' maxwidgets='1' showaddelement='no'>
+        <b:section class='footer-links' id='footer-1' maxwidgets='1' showaddelement='no'>
           <b:widget id='PageList2' locked='false' title='' type='PageList'/>
         </b:section>
       </div>
