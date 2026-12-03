@@ -334,6 +334,7 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
   .pf-hero{padding-top:clamp(40px,12vw,72px)}
   .pf-contact-in{flex-direction:column;align-items:flex-start}
 }
+.widget.PopularPosts:not(:has([role='feed']>*)){display:none}
 ]]></b:skin>
 </head>
 <body class='nashra'>
@@ -425,10 +426,16 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
               <span data-ar='مشاريع اشتغلت عليها' data-en='Projects I built'>مشاريع اشتغلت عليها</span>
             </div>
             <div class='pf-grid'>
-              <b:loop values='data:posts' var='post'>
-                <b:include data='post' name='card'/>
-              </b:loop>
-            </div>
+<b:with value='data:posts any (p =&gt; p.labels any (l =&gt; l.name == &quot;مشاريع&quot;))' var='ok'>
+<b:with value='data:ok and !data:blog.searchLabel and !data:blog.searchQuery' var='filt'>
+<b:loop values='data:posts' var='post'>
+<b:if cond='!data:filt or data:post.labels any (l =&gt; l.name == &quot;مشاريع&quot;)'>
+<b:include data='post' name='card'/>
+</b:if>
+</b:loop>
+</b:with>
+</b:with>
+</div>
             <b:include name='pager'/>
           </div>
         </section>

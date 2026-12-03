@@ -241,6 +241,30 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
 .hero{margin-bottom:26px}
 @media(max-width:700px){.sq-intro{padding-top:28px}.sq-btn{width:100%;justify-content:center}}
 
+
+/* feed layout: first game is the lead, next two are compact tiles, the rest are cards */
+.feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.feed .hot-only,.feed .snippet{display:none}
+.feed>.fi:nth-child(1){grid-column:1/4;grid-row:1/3;position:relative;min-height:380px;display:flex;align-items:flex-end}
+.feed>.fi:nth-child(1)>a{position:absolute;inset:0}
+.feed>.fi:nth-child(1) figure{aspect-ratio:auto;height:100%}
+.feed>.fi:nth-child(1) figure img{opacity:.92}
+.feed>.fi:nth-child(1)::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(4,6,10,.96) 8%,rgba(4,6,10,.6) 45%,rgba(4,6,10,.1) 100%);pointer-events:none}
+.feed>.fi:nth-child(1) .game-body{position:relative;z-index:2;padding:26px;width:100%}
+.feed>.fi:nth-child(1) .hot-only{display:inline-flex}
+.feed>.fi:nth-child(1) .hero-actions{display:flex}
+.feed>.fi:nth-child(1) .snippet{display:block;color:#c3cede;font-size:15px;margin:0 0 14px;max-width:52ch}
+.feed>.fi:nth-child(1) h2{font-size:clamp(24px,3.2vw,36px);margin:12px 0 8px;font-weight:900;text-wrap:balance}
+.feed>.fi:nth-child(1) .tag:not(.hot-only){display:none}
+.feed>.fi:nth-child(1) .meta{display:none}
+.feed>.fi:nth-child(2),.feed>.fi:nth-child(3){grid-column:4;display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;padding:12px}
+.feed>.fi:nth-child(2) figure,.feed>.fi:nth-child(3) figure{aspect-ratio:1/1;border-radius:9px}
+.feed>.fi:nth-child(2) .play-fab,.feed>.fi:nth-child(3) .play-fab{display:none}
+.feed>.fi:nth-child(2) .game-body,.feed>.fi:nth-child(3) .game-body{padding:0}
+.feed>.fi:nth-child(2) h2,.feed>.fi:nth-child(3) h2{font-size:15px}
+@media(max-width:1024px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}.feed>.fi:nth-child(1){grid-column:1/-1;grid-row:auto;min-height:320px}.feed>.fi:nth-child(2),.feed>.fi:nth-child(3){grid-column:auto}}
+@media(max-width:760px){.feed{gap:12px}.feed>.fi:nth-child(1){min-height:280px}.feed>.fi:nth-child(1) .game-body{padding:18px}.feed>.fi:nth-child(2),.feed>.fi:nth-child(3){grid-column:1/-1}.feed>.fi:nth-child(n+4) h2{font-size:14px}}
+.widget.PopularPosts:not(:has([role='feed']>*)){display:none}
 ]]></b:skin>
 </head>
 <body class='le3ba'>
@@ -327,69 +351,32 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
               </section>
               </b:if>
               <a id='top-stories'></a>
-              <div class='hero'>
-                <b:loop values='data:posts' var='post' index='i'>
-                  <b:if cond='data:i == 0'>
-                    <article class='hero-main'>
-                      <b:if cond='data:post.featuredImage'>
-                        <img expr:alt='data:post.title' expr:src='data:post.featuredImage'/>
-                      </b:if>
-                      <div class='hero-body'>
-                        <span class='tag tag--hot' data-ar='لعبة الأسبوع' data-en='Game of the week'>لعبة الأسبوع</span>
-                        <h2><a expr:href='data:post.url'><data:post.title/></a></h2>
-                        <p><data:post.snippets.short/></p>
-                        <div class='hero-actions'>
-                          <a class='btn-play' expr:href='data:post.url'>
-                            <svg fill='currentColor' height='14' viewBox='0 0 24 24' width='14'><path d='M8 5v14l11-7z'/></svg>
-                            <span data-ar='العب دلوقتي' data-en='Play now'>العب دلوقتي</span>
-                          </a>
-                          <span class='tag' data-ar='مجاني' data-en='Free'>مجاني</span>
-                        </div>
-                      </div>
-                    </article>
-                  </b:if>
-                </b:loop>
-                <div class='hero-side'>
-                  <b:loop values='data:posts' var='post' index='i'>
-                    <b:if cond='data:i == 1 or data:i == 2'>
-                      <article class='tile'>
-                        <a expr:href='data:post.url'>
-                          <figure>
-                            <b:if cond='data:post.featuredImage'>
-                              <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/>
-                            </b:if>
-                          </figure>
-                        </a>
-                        <div>
-                          <b:loop values='data:post.labels' var='label' index='li'>
-                            <b:if cond='data:li == 0'>
-                              <a class='tag' expr:href='data:label.url'><data:label.name/></a>
-                            </b:if>
-                          </b:loop>
-                          <h3><a expr:href='data:post.url'><data:post.title/></a></h3>
-                          <div class='meta'><span class='stars'>★★★★★</span></div>
-                        </div>
-                      </article>
-                    </b:if>
-                  </b:loop>
-                </div>
-              </div>
-
-              <div class='sec-head'>
-                <h2><span data-ar='كل الألعاب' data-en='All games'>كل الألعاب</span></h2>
-                <span class='line'></span>
-                <a expr:href='data:blog.homepageUrl'><span data-ar='المزيد' data-en='More'>المزيد</span></a>
-              </div>
-
-              <div class='grid-games'>
-                <b:loop values='data:posts' var='post' index='i'>
-                  <b:if cond='data:i &gt; 2'>
-                    <b:include data='post' name='card'/>
-                  </b:if>
-                </b:loop>
-              </div>
-
-              <b:include name='pager'/>
+<b:with value='data:posts any (p =&gt; p.labels any (l =&gt; l.name == &quot;ألعاب&quot;))' var='ok'>
+<b:with value='data:ok and !data:blog.searchLabel and !data:blog.searchQuery' var='filt'>
+<div class='feed'>
+<b:loop values='data:posts' var='post'>
+<b:if cond='!data:filt or data:post.labels any (l =&gt; l.name == &quot;ألعاب&quot;)'>
+<article class='game fi'>
+<a expr:href='data:post.url'><figure><b:if cond='data:post.featuredImage'><img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/></b:if><span class='play-fab'><span><svg fill='currentColor' viewBox='0 0 24 24'><path d='M8 5v14l11-7z'/></svg></span></span></figure></a>
+<div class='game-body'>
+<span class='tag tag--hot hot-only' data-ar='لعبة الأسبوع' data-en='Game of the week'>لعبة الأسبوع</span>
+<b:loop values='data:post.labels' var='label'>
+<b:if cond='data:label.name != &quot;ألعاب&quot;'>
+<a class='tag' expr:href='data:label.url'><data:label.name/></a>
+</b:if>
+</b:loop>
+<h2><a expr:href='data:post.url'><data:post.title/></a></h2>
+<p class='snippet'><data:post.snippets.short/></p>
+<div class='meta'><span class='stars'>★★★★★</span><span data-ar='مجاني' data-en='Free'>مجاني</span></div>
+<div class='hero-actions hot-only'><a class='btn-play' expr:href='data:post.url'><svg fill='currentColor' height='14' viewBox='0 0 24 24' width='14'><path d='M8 5v14l11-7z'/></svg><span data-ar='العب دلوقتي' data-en='Play now'>العب دلوقتي</span></a></div>
+</div>
+</article>
+</b:if>
+</b:loop>
+</div>
+</b:with>
+</b:with>
+<b:include name='pager'/>
             </b:includable>
 
             <b:includable id='card' var='post'>
