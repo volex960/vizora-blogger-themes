@@ -1,5 +1,9 @@
 # Wajha / واجهة — portfolio theme for Blogger
 
+> **Import status: not ready.** Blogger accepts this XML but creates no widgets for it, so the
+> live blog renders empty. Nashra and Le3ba import and render correctly. This file is kept for
+> reference until the rebuild lands; do not install it on a real blog yet.
+
 A quiet, editorial portfolio: your name at the top, a statement, selected work, services, about, and one clear way to contact you. Uses Blogger posts as projects.
 
 ![Wajha home](screenshot-home-desktop.png)

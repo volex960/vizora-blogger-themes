@@ -8,7 +8,7 @@ Built by [VIZORA Creative Media](https://vizora.surge.sh/) · [@ahmed_vizora](ht
 |---|---|---|
 | **[Nashra / نشرة](nashra/)** | Magazine, news site, editorial blog | [demo](nashra/preview-home.html) |
 | **[Le3ba / لعبة](le3ba/)** | Arcade, browser games, game reviews | [demo](le3ba/preview-home.html) |
-| **[Wajha / واجهة](wajha/)** | Portfolio, studio, personal services | [demo](wajha/preview-home.html) |
+| **[Wajha / واجهة](wajha/)** (import under repair) | Portfolio, studio, personal services | [demo](wajha/preview-home.html) |
 
 ## What every theme has
 
