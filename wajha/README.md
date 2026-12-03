@@ -39,3 +39,6 @@ A light, editorial portfolio: your name at the top, a statement, selected work, 
 Posts are your projects: the first post image becomes the card cover, the post labels become the tags, and the post author is shown as the client on the project page.
 
 Free for your own sites and client work. Please don't resell the file as a template.
+
+## Preview (live Blogger render)
+Captured from this theme imported into a real Blogger blog: `screenshot-home-desktop.png`, `screenshot-cta-desktop.png` (end-of-page call to action) and `screenshot-home-mobile.png` (390px).

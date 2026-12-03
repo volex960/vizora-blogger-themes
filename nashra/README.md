@@ -42,3 +42,6 @@ Section headings and UI strings carry `data-ar` / `data-en` attributes; edit bot
 - The theme uses Blogger's built-in comment system, so comments keep working with no extra setup.
 
 Free for your own sites and client work. Please don't resell the file as a template.
+
+## Preview (live Blogger render)
+Captured from this theme imported into a real Blogger blog: `screenshot-home-desktop.png`, `screenshot-cta-desktop.png` (end-of-page call to action) and `screenshot-home-mobile.png` (390px).

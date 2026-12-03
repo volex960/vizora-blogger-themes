@@ -37,3 +37,6 @@ Write a post, set a featured image (the game's cover), put the game's `<iframe>`
 | Sidebar CTA | `.cta-box` block |
 
 Free for your own sites and client work. Please don't resell the file as a template.
+
+## Preview (live Blogger render)
+Captured from this theme imported into a real Blogger blog: `screenshot-home-desktop.png`, `screenshot-cta-desktop.png` (end-of-page call to action) and `screenshot-home-mobile.png` (390px).
