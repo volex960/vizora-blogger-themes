@@ -440,21 +440,11 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
 
       <b:includable id='project' var='post'>
         <a class='project' expr:href='data:post.url'>
-          <figure>
-            <b:if cond='data:post.featuredImage'>
-              <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/>
-            </b:if>
-          </figure>
-          <b:loop values='data:post.labels' var='label' index='li'>
-            <b:if cond='data:li == 0'><span class='eyebrow'><data:label.name/></span></b:if>
-          </b:loop>
+          <b:if cond='data:post.featuredImage'>
+            <figure><img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/></figure>
+          </b:if>
           <h3><data:post.title/></h3>
           <p><data:post.snippets.short/></p>
-          <div class='tags'>
-            <b:loop values='data:post.labels' var='label'>
-              <span><data:label.name/></span>
-            </b:loop>
-          </div>
         </a>
       </b:includable>
 
@@ -462,8 +452,6 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
         <div class='pager'>
           <b:if cond='data:newerPageUrl'>
             <a expr:href='data:newerPageUrl' rel='prev'><span data-ar='الأحدث' data-en='Newer'>الأحدث</span></a>
-          <b:else/>
-            <span></span>
           </b:if>
           <b:if cond='data:olderPageUrl'>
             <a expr:href='data:olderPageUrl' rel='next'><span data-ar='مشاريع أقدم' data-en='Older projects'>مشاريع أقدم</span></a>
@@ -473,56 +461,24 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
 
       <b:includable id='caseStudy' var='post'>
         <article class='case'>
-          <div class='wrap'>
-            <div class='case-head'>
-              <b:loop values='data:post.labels' var='label' index='li'>
-                <b:if cond='data:li == 0'><a class='eyebrow' expr:href='data:label.url'><data:label.name/></a></b:if>
-              </b:loop>
-              <h1 class='post-title'><data:post.title/></h1>
-              <div class='case-meta'>
-                <div><span data-ar='العميل' data-en='Client'>العميل</span><strong><data:post.author.name/></strong></div>
-                <div><span data-ar='التاريخ' data-en='Date'>التاريخ</span><strong><data:post.timestamp/></strong></div>
-                <div><span data-ar='النوع' data-en='Type'>النوع</span><strong><b:loop values='data:post.labels' var='label' index='li'><b:if cond='data:li == 0'><data:label.name/></b:if></b:loop></strong></div>
-              </div>
-            </div>
-            <b:if cond='data:post.featuredImage'>
-              <figure class='case-cover'><img expr:alt='data:post.title' expr:src='data:post.featuredImage'/></figure>
-            </b:if>
-            <div class='post-body' id='postBody'><data:post.body/></div>
-            <div class='case-foot'>
-              <div class='tags'>
-                <b:loop values='data:post.labels' var='label'>
-                  <a expr:href='data:label.url' rel='tag'><data:label.name/></a>
-                </b:loop>
-              </div>
-              <div class='share'>
-                <a expr:href='&quot;https://wa.me/?text=&quot; + data:post.url' rel='nofollow noopener' target='_blank' title='WhatsApp'>
-                  <svg fill='currentColor' viewBox='0 0 24 24'><path d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z'/></svg>
-                </a>
-                <a expr:href='&quot;https://twitter.com/intent/tweet?url=&quot; + data:post.url' rel='nofollow noopener' target='_blank' title='X'>
-                  <svg fill='currentColor' viewBox='0 0 24 24'><path d='M17.5 3h3.2l-7 8 8.3 10h-6.5l-5-6.2-5.8 6.2H1.5l7.5-8.5L1 3h6.6l4.6 5.7L17.5 3Z'/></svg>
-                </a>
-                <button class='copy-link' title='Copy link' type='button'>
-                  <svg fill='none' stroke='currentColor' stroke-width='2' viewBox='0 0 24 24'><path d='M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1'/><path d='M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1'/></svg>
-                </button>
-              </div>
-            </div>
-            <b:if cond='data:post.allowComments'>
-              <b:include data='post' name='comments'/>
-            </b:if>
+          <div class='wrap case-head'>
+            <b:loop values='data:post.labels' var='label' index='li'>
+              <b:if cond='data:li == 0'><a class='eyebrow' expr:href='data:label.url'><data:label.name/></a></b:if>
+            </b:loop>
+            <h1><data:post.title/></h1>
+            <p class='lead'><data:post.snippets.short/></p>
           </div>
+          <b:if cond='data:post.featuredImage'>
+            <div class='wrap'><figure class='case-cover'><img expr:alt='data:post.title' expr:src='data:post.featuredImage'/></figure></div>
+          </b:if>
+          <div class='wrap case-body post-body'><data:post.body/></div>
         </article>
       </b:includable>
 
       <b:includable id='staticPage' var='post'>
         <article class='case'>
-          <div class='wrap'>
-            <div class='case-head'>
-              <span class='eyebrow' data-ar='صفحة' data-en='Page'>صفحة</span>
-              <h1 class='post-title'><data:post.title/></h1>
-            </div>
-            <div class='post-body' id='postBody'><data:post.body/></div>
-          </div>
+          <div class='wrap case-head'><h1><data:post.title/></h1></div>
+          <div class='wrap case-body post-body'><data:post.body/></div>
         </article>
       </b:includable>
     </b:widget>
