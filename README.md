@@ -1,6 +1,6 @@
 # VIZORA Blogger themes
 
-Original Blogger themes built from scratch for Arabic-first sites: a magazine/news theme, an arcade/games theme, and a portfolio theme. Every theme is a single `.xml` file you import into Blogger. No build step, no framework, no jQuery.
+Original Blogger themes built from scratch for Arabic-first sites: magazine/news, arcade games, portfolio, product landing, and an arcade theme for a browser-games site. Every theme is a single `.xml` file you import into Blogger. No build step, no framework, no jQuery.
 
 Built by [VIZORA Creative Media](https://vizora.surge.sh/) · [@ahmed_vizora](https://x.com/ahmed_vizora)
 
@@ -10,6 +10,7 @@ Built by [VIZORA Creative Media](https://vizora.surge.sh/) · [@ahmed_vizora](ht
 | **[Le3ba / لعبة](le3ba/)** | Arcade, browser games, game reviews | [demo](le3ba/preview-home.html) |
 | **[Wajha / واجهة](wajha/)** | Portfolio, studio, personal services | [demo](wajha/preview-home.html) |
 | **[Barq / برق](barq/)** | Product landing page, digital product sales | [screens](barq/desktop-top.png) |
+| **[PIXORA / بيكسورا](pixora/)** | Browser-games site, arcade, game reviews | [screens](pixora/desktop-top.png) |
 
 ## What every theme has
 
@@ -35,6 +36,7 @@ nashra/   nashra.xml  + README, previews, screenshots
 le3ba/    le3ba.xml   + README, previews, screenshots
 wajha/    wajha.xml   + README, previews, screenshots
 barq/     barq.xml    + README, screenshots
+pixora/   pixora.xml  + README, screenshots
 ```
 
 Each folder has `preview-home.html` and `preview-post.html`: static renders of the theme with sample content, so you can look at the design without touching a blog.
