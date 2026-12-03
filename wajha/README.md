@@ -1,16 +1,13 @@
 # Wajha / واجهة — portfolio theme for Blogger
 
-> **Import status: not ready.** Blogger accepts this XML but creates no widgets for it, so the
-> live blog renders empty. Nashra and Le3ba import and render correctly. This file is kept for
-> reference until the rebuild lands; do not install it on a real blog yet.
 
-A quiet, editorial portfolio: your name at the top, a statement, selected work, services, about, and one clear way to contact you. Uses Blogger posts as projects.
+A light, editorial portfolio: your name at the top, a statement, selected work, and one clear way to contact you. Uses Blogger posts as projects. Verified live on Blogger: the theme imports and renders, posts appear as project cards, and the AR/EN switch works.
 
 ![Wajha home](screenshot-home-desktop.png)
 
 ## Look
 
-- Warm off-white paper, near-black ink, one electric-blue accent. Fraunces for Latin display, Almarai + Tajawal for Arabic.
+- Warm off-white paper (#f6f5f1), near-black ink, one electric-blue accent (#2f5bff). Almarai + Tajawal for Arabic, Fraunces for Latin display.
 - Hero: eyebrow, large statement, lead paragraph, two calls to action, and a stats column (projects, delivery time, performance) with an availability dot.
 - Scrolling marquee of skills, project grid with 4:3 covers, numbered service columns, about block with a portrait, dark contact panel.
 - Subtle reveal-on-scroll for cards and sections; respects `prefers-reduced-motion`.
