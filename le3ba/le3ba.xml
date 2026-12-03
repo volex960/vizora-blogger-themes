@@ -227,6 +227,20 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
 
 /* posts without a featured image should not leave an empty frame */
 .hero-item figure:not(:has(img)),.hero-main figure:not(:has(img)),.card figure:not(:has(img)){display:none}
+
+/* squeeze pass */
+.sq-intro{padding:clamp(40px,6vw,88px) 0 clamp(28px,4vw,48px);max-width:860px}
+.sq-intro .eyebrow{display:inline-block;font-size:13px;font-weight:700;color:var(--cyan);margin-bottom:14px}
+.sq-intro h1{font-family:var(--font-head);font-size:clamp(34px,5.4vw,64px);line-height:1.12;text-wrap:balance;margin:0 0 16px;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sq-intro p{font-size:clamp(16px,2vw,20px);color:var(--dim);margin:0 0 26px;max-width:50ch}
+.sq-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--cyan),var(--violet));color:#05070c;padding:15px 32px;border-radius:999px;font-weight:800;text-decoration:none;font-size:17px;box-shadow:var(--glow-cyan)}
+.sq-btn:hover{filter:brightness(1.1)}
+.sq-cta{margin-top:clamp(40px,6vw,72px);padding:clamp(48px,7vw,92px) 0;text-align:center;background:radial-gradient(700px 300px at 50% 0,rgba(168,85,247,.28),transparent 70%),var(--bg-2);border-top:1px solid var(--line)}
+.sq-cta h2{font-family:var(--font-head);font-size:clamp(28px,4.6vw,52px);line-height:1.15;margin:0 0 12px;color:var(--text)}
+.sq-cta p{margin:0 auto 28px;color:var(--dim);max-width:46ch;font-size:17px}
+.hero{margin-bottom:26px}
+@media(max-width:700px){.sq-intro{padding-top:28px}.sq-btn{width:100%;justify-content:center}}
+
 ]]></b:skin>
 </head>
 <body class='le3ba'>
@@ -304,6 +318,15 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
                 </div>
               </b:if>
 
+              <b:if cond='data:blog.pageType == &quot;index&quot; and !data:blog.searchLabel and !data:blog.searchQuery'>
+              <section class='sq-intro'>
+                <span class='eyebrow' data-ar='ألعاب أونلاين' data-en='Online games'>ألعاب أونلاين</span>
+                <h1 data-ar='العب دلوقتي. من غير تحميل.' data-en='Play now. No download.'>العب دلوقتي. من غير تحميل.</h1>
+                <p data-ar='مئات الألعاب المجانية تفتح من المتصفح مباشرة، على الموبايل والكمبيوتر.' data-en='Hundreds of free games that open straight in your browser, on phone and desktop.'>مئات الألعاب المجانية تفتح من المتصفح مباشرة، على الموبايل والكمبيوتر.</p>
+                <a class='sq-btn' href='#top-stories'><span data-ar='ابدأ اللعب' data-en='Start playing'>ابدأ اللعب</span></a>
+              </section>
+              </b:if>
+              <a id='top-stories'></a>
               <div class='hero'>
                 <b:loop values='data:posts' var='post' index='i'>
                   <b:if cond='data:i == 0'>
@@ -477,6 +500,14 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
     </div>
   </div>
 </main>
+
+<section class='sq-cta'>
+  <div class='wrap'>
+    <h2 data-ar='جاهز للجولة الجاية؟' data-en='Ready for the next round?'>جاهز للجولة الجاية؟</h2>
+    <p data-ar='كل الألعاب في مكان واحد، ولعبة جديدة كل أسبوع.' data-en='Every game in one place, with a new one every week.'>كل الألعاب في مكان واحد، ولعبة جديدة كل أسبوع.</p>
+    <a class='sq-btn' expr:href='data:blog.homepageUrl + &quot;search&quot;'><span data-ar='تصفح كل الألعاب' data-en='Browse all games'>تصفح كل الألعاب</span></a>
+  </div>
+</section>
 
 <footer class='site-footer'>
   <div class='wrap'>

@@ -286,6 +286,54 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
 
 /* posts without a featured image should not leave an empty frame */
 .hero-item figure:not(:has(img)),.hero-main figure:not(:has(img)),.card figure:not(:has(img)){display:none}
+
+/* ===== portfolio layout ===== */
+.pf-hero{padding:clamp(64px,11vw,132px) 0 clamp(40px,6vw,72px);border-bottom:1px solid var(--line);background:var(--paper)}
+.pf-hero .wrap{max-width:980px}
+.pf-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--muted);margin-bottom:18px}
+.pf-eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+.pf-name{font-family:var(--font-head);font-weight:800;font-size:clamp(40px,7.4vw,88px);line-height:.98;letter-spacing:-.04em;margin:0 0 20px;color:var(--ink)}
+.pf-line{font-size:clamp(18px,2.2vw,24px);line-height:1.65;color:var(--ink-soft);max-width:34ch;margin:0 0 30px}
+.pf-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pf-btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;background:var(--ink);color:var(--paper);font-weight:700;font-size:15.5px;text-decoration:none;border:1px solid var(--ink);transition:transform .16s ease,opacity .16s ease}
+.pf-btn:hover{transform:translateY(-1px);opacity:.92}
+.pf-btn--ghost{background:transparent;color:var(--ink)}
+.pf-btn--light{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.pf-work{padding:clamp(48px,7vw,88px) 0}
+.pf-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:clamp(24px,3vw,40px)}
+.pf-head h2{font-family:var(--font-head);font-size:clamp(26px,3.6vw,40px);letter-spacing:-.03em;margin:0}
+.pf-head span{font-size:14px;color:var(--muted)}
+.pf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.6vw,32px)}
+.pf-card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
+.pf-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.pf-card img{display:block;width:100%;aspect-ratio:16/11;object-fit:cover}
+.pf-ph{aspect-ratio:16/11;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--ink),#2b3a67);color:rgba(255,255,255,.85);font-family:var(--font-head);font-size:22px;font-weight:800;text-align:center;padding:16px}
+.pf-card-b{padding:18px 20px 22px}
+.pf-card-b h3{font-family:var(--font-head);font-size:19.5px;line-height:1.45;margin:0 0 8px;color:var(--ink)}
+.pf-card-b p{margin:0;font-size:14.6px;line-height:1.7;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pf-contact{background:var(--ink);color:var(--paper);padding:clamp(48px,7vw,88px) 0}
+.pf-contact-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+.pf-contact h2{font-family:var(--font-head);font-size:clamp(28px,4.4vw,46px);letter-spacing:-.03em;margin:0 0 10px;color:var(--paper)}
+.pf-contact p{margin:0;font-size:17px;color:rgba(255,255,255,.72);max-width:44ch}
+.pf-case{padding:clamp(44px,6vw,84px) 0}
+.pf-case-head{max-width:840px;margin:0 auto clamp(24px,3vw,40px)}
+.pf-case-head h1{font-family:var(--font-head);font-size:clamp(32px,5vw,58px);line-height:1.08;letter-spacing:-.035em;margin:12px 0 16px}
+.pf-case-head .pf-line{max-width:52ch;margin:0}
+.pf-cover{max-width:1000px;margin:0 auto clamp(28px,4vw,48px);padding:0 20px}
+.pf-cover img{width:100%;border-radius:12px;display:block}
+.pf-body{max-width:760px;margin:0 auto;padding:0 20px}
+.pf-foot-strip{border-top:1px solid var(--line);padding:clamp(28px,4vw,48px) 0}
+.pf-foot-strip .widget{margin-bottom:22px}
+.pf-foot-strip .widget > h2,.pf-foot-strip .widget > .title{font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.pf-foot-strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px}
+.pf-foot-strip li{border:0;padding:0;font-size:14.5px}
+.pf-foot-strip a{color:var(--ink-soft)}
+.pf-foot-strip select,.pf-foot-strip input[type='text']{padding:9px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:14px;background:transparent;color:var(--ink)}
+@media(max-width:720px){
+  .pf-grid{grid-template-columns:1fr}
+  .pf-hero{padding-top:clamp(40px,12vw,72px)}
+  .pf-contact-in{flex-direction:column;align-items:flex-start}
+}
 ]]></b:skin>
 </head>
 <body class='nashra'>
@@ -340,227 +388,127 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
 </nav>
 
 <main class='site-main'>
-  <div class='wrap'>
-    <div class='layout'>
-      <div class='content'>
-        <b:section id='main' showaddelement='no'>
-          <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
-            <b:includable id='main' var='top'>
-              <b:if cond='data:blog.pageType == &quot;item&quot;'>
-                <b:loop values='data:posts' var='post'>
-                  <b:include data='post' name='postFull'/>
-                </b:loop>
-              <b:elseif cond='data:blog.pageType == &quot;static_page&quot;'/>
-                <b:loop values='data:posts' var='post'>
-                  <b:include data='post' name='postPage'/>
-                </b:loop>
-              <b:else/>
-                <b:include name='indexView'/>
-              </b:if>
-            </b:includable>
 
-            <b:includable id='indexView'>
-              <b:if cond='data:blog.searchLabel'>
-                <div class='page-intro'>
-                  <span class='kicker' data-ar='قسم' data-en='Section'>قسم</span>
-                  <h1><data:blog.searchLabel/></h1>
-                </div>
-              </b:if>
-              <b:if cond='data:blog.searchQuery'>
-                <div class='page-intro'>
-                  <span class='kicker' data-ar='نتائج البحث' data-en='Search results'>نتائج البحث</span>
-                  <h1><data:blog.searchQuery/></h1>
-                </div>
-              </b:if>
-
-              <div class='hero'>
-                <b:loop values='data:posts' var='post' index='i'>
-                  <b:if cond='data:i == 0'>
-                    <article class='hero-main'>
-                      <b:if cond='data:post.featuredImage'>
-                        <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='eager'/>
-                      </b:if>
-                      <div class='hero-body'>
-                        <b:loop values='data:post.labels' var='label' index='li'>
-                          <b:if cond='data:li == 0'>
-                            <a class='kicker' expr:href='data:label.url'><data:label.name/></a>
-                          </b:if>
-                        </b:loop>
-                        <h2><a expr:href='data:post.url'><data:post.title/></a></h2>
-                        <p><data:post.snippets.short/></p>
-                        <div class='meta'>
-                          <span><data:post.author.name/></span>
-                          <span class='dot'></span>
-                          <time><data:post.timestamp/></time>
-                        </div>
-                      </div>
-                    </article>
-                  </b:if>
-                </b:loop>
-                <div class='hero-side'>
-                  <b:loop values='data:posts' var='post' index='i'>
-                    <b:if cond='data:i == 1 or data:i == 2'>
-                      <article class='hero-item'>
-                        <a expr:href='data:post.url'>
-                          <figure>
-                            <b:if cond='data:post.featuredImage'>
-                              <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/>
-                            </b:if>
-                          </figure>
-                        </a>
-                        <div>
-                          <b:loop values='data:post.labels' var='label' index='li'>
-                            <b:if cond='data:li == 0'>
-                              <a class='kicker' expr:href='data:label.url'><data:label.name/></a>
-                            </b:if>
-                          </b:loop>
-                          <h3><a expr:href='data:post.url'><data:post.title/></a></h3>
-                          <div class='meta'><time><data:post.timestamp/></time></div>
-                        </div>
-                      </article>
-                    </b:if>
-                  </b:loop>
-                </div>
-              </div>
-
-              <div class='sec-head'>
-                <h2 data-ar='أعمال مختارة' data-en='Selected work'>أعمال مختارة</h2>
-                <span class='line'></span>
-              </div>
-
-              <div class='post-grid'>
-                <b:loop values='data:posts' var='post' index='i'>
-                  <b:if cond='data:i &gt; 2'>
-                    <b:include data='post' name='card'/>
-                  </b:if>
-                </b:loop>
-              </div>
-
-              <b:include name='pager'/>
-            </b:includable>
-
-            <b:includable id='card' var='post'>
-              <article class='card'>
-                <a expr:href='data:post.url'>
-                  <figure>
-                    <b:if cond='data:post.featuredImage'>
-                      <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/>
-                    </b:if>
-                  </figure>
-                </a>
-                <b:loop values='data:post.labels' var='label' index='li'>
-                  <b:if cond='data:li == 0'>
-                    <a class='kicker' expr:href='data:label.url'><data:label.name/></a>
-                  </b:if>
-                </b:loop>
-                <h2><a expr:href='data:post.url'><data:post.title/></a></h2>
-                <p class='snippet'><data:post.snippets.short/></p>
-                <div class='meta'>
-                  <span><data:post.author.name/></span>
-                  <span class='dot'></span>
-                  <time><data:post.timestamp/></time>
-                </div>
-              </article>
-            </b:includable>
-
-            <b:includable id='pager'>
-              <div class='pager'>
-                <b:if cond='data:newerPageUrl'>
-                  <a expr:href='data:newerPageUrl' rel='prev'><span data-ar='الأحدث' data-en='Newer'>الأحدث</span></a>
-                <b:else/>
-                  <span></span>
-                </b:if>
-                <b:if cond='data:olderPageUrl'>
-                  <a expr:href='data:olderPageUrl' rel='next'><span data-ar='أقدم' data-en='Older'>أقدم</span></a>
-                </b:if>
-              </div>
-            </b:includable>
-
-            <b:includable id='postFull' var='post'>
-              <article class='article' itemscope='itemscope' itemtype='https://schema.org/Article'>
-                <b:loop values='data:post.labels' var='label' index='li'>
-                  <b:if cond='data:li == 0'>
-                    <a class='kicker' expr:href='data:label.url'><data:label.name/></a>
-                  </b:if>
-                </b:loop>
-                <h1 class='post-title' itemprop='headline'><data:post.title/></h1>
-                <div class='meta'>
-                  <span class='author' itemprop='author'><data:post.author.name/></span>
-                  <span class='dot'></span>
-                  <time><data:post.timestamp/></time>
-                  <span class='dot'></span>
-                  <span class='read-time'></span>
-                </div>
-                <b:if cond='data:post.featuredImage'>
-                  <figure class='article-img'>
-                    <img expr:alt='data:post.title' expr:src='data:post.featuredImage' itemprop='image'/>
-                  </figure>
-                </b:if>
-                <div class='post-body' id='postBody' itemprop='articleBody'><data:post.body/></div>
-                <div class='post-foot'>
-                  <div class='tags'>
-                    <b:loop values='data:post.labels' var='label'>
-                      <a expr:href='data:label.url' rel='tag'><data:label.name/></a>
-                    </b:loop>
-                  </div>
-                  <div class='share'>
-                    <span data-ar='شارك' data-en='Share'>شارك</span>
-                    <a expr:href='&quot;https://wa.me/?text=&quot; + data:post.url' rel='nofollow noopener' target='_blank' title='WhatsApp'>
-                      <svg fill='currentColor' viewBox='0 0 24 24'><path d='M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4.4-2.9 9 9 0 0 1-1.9-3c-.2-.6 0-1.2.3-1.6l.6-.7c.2-.2.4-.2.6-.2h.4c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.4.5c-.1.2-.2.3 0 .6a8 8 0 0 0 3.4 2.9c.3.1.4 0 .6-.1l.6-.7c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.4v.4Z'/></svg>
-                    </a>
-                    <a expr:href='&quot;https://twitter.com/intent/tweet?url=&quot; + data:post.url' rel='nofollow noopener' target='_blank' title='X'>
-                      <svg fill='currentColor' viewBox='0 0 24 24'><path d='M17.5 3h3.2l-7 8 8.3 10h-6.5l-5-6.2-5.8 6.2H1.5l7.5-8.5L1 3h6.6l4.6 5.7L17.5 3Zm-1.1 16h1.8L7.7 4.8H5.8L16.4 19Z'/></svg>
-                    </a>
-                    <a expr:href='&quot;https://www.facebook.com/sharer/sharer.php?u=&quot; + data:post.url' rel='nofollow noopener' target='_blank' title='Facebook'>
-                      <svg fill='currentColor' viewBox='0 0 24 24'><path d='M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1Z'/></svg>
-                    </a>
-                    <button class='copy-link' data-ar='نسخ' data-en='Copy' type='button' title='Copy link'>
-                      <svg fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'><path d='M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1'/><path d='M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1'/></svg>
-                    </button>
-                  </div>
-                </div>
-                <div class='author-box'>
-                  <div class='avatar'><data:post.author.name/></div>
-                  <div>
-                    <h3><data:post.author.name/></h3>
-                    <p data-ar='مصمم ومطوّر ويب' data-en='Designer &amp; developer'>مصمم ومطوّر ويب</p>
-                  </div>
-                </div>
-                <b:if cond='data:post.allowComments'>
-                  <b:include data='post' name='comments'/>
-                </b:if>
-              </article>
-            </b:includable>
-
-            <b:includable id='postPage' var='post'>
-              <article class='article'>
-                <h1 class='post-title'><data:post.title/></h1>
-                <div class='post-body' id='postBody'><data:post.body/></div>
-              </article>
-            </b:includable>
-          </b:widget>
-        </b:section>
+  <section class='pf-hero'>
+    <div class='wrap'>
+      <span class='pf-eyebrow'><i></i><span data-ar='مصمم ومطوّر ويب — القاهرة' data-en='Web designer &amp; developer — Cairo'>مصمم ومطوّر ويب — القاهرة</span></span>
+      <h1 class='pf-name'><data:blog.title/></h1>
+      <p class='pf-line' data-ar='أبني مواقع عربية سريعة، نظيفة، وتشتغل على أي موبايل. قوالب بلوجر، مواقع شركات، ومتاجر.' data-en='I build fast Arabic websites that work on any phone: Blogger themes, company sites and shops.'>أبني مواقع عربية سريعة، نظيفة، وتشتغل على أي موبايل. قوالب بلوجر، مواقع شركات، ومتاجر.</p>
+      <div class='pf-cta'>
+        <a class='pf-btn' href='#work'><span data-ar='شوف الشغل' data-en='See the work'>شوف الشغل</span></a>
+        <a class='pf-btn pf-btn--ghost' expr:href='data:blog.homepageUrl + &quot;p/contact.html&quot;'><span data-ar='كلّمني' data-en='Get in touch'>كلّمني</span></a>
       </div>
-
-      <aside class='sidebar'>
-        <div class='widget newsletter'>
-          <h2 data-ar='تواصل معي' data-en='Start a project'>تواصل معي</h2>
-          <p data-ar='اكتب بريدك وأرد عليك في نفس اليوم.' data-en='Leave your email, I reply the same day.'>اكتب بريدك وأرد عليك في نفس اليوم.</p>
-          <form action='#' method='post' onsubmit='return false;'>
-            <input data-ar-placeholder='بريدك الإلكتروني' data-en-placeholder='Your email' placeholder='بريدك الإلكتروني' type='email'/>
-            <button data-ar='أرسل' data-en='Send' type='submit'>أرسل</button>
-          </form>
-        </div>
-        <b:section class='sidebar-widgets' id='sidebar-right-1' showaddelement='yes'>
-          <b:widget id='PopularPosts1' locked='false' title='الأكثر قراءة' type='PopularPosts'/>
-          <b:widget id='Label1' locked='false' title='الأقسام' type='Label'/>
-          <b:widget id='BlogSearch1' locked='false' title='بحث' type='BlogSearch'/>
-          <b:widget id='BlogArchive1' locked='false' title='الأرشيف' type='BlogArchive'/>
-          <b:widget id='Profile1' locked='false' title='من أنا' type='Profile'/>
-        </b:section>
-      </aside>
     </div>
-  </div>
+  </section>
+
+  <b:section id='main' showaddelement='no'>
+    <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
+      <b:includable id='main' var='top'>
+        <b:if cond='data:blog.pageType == &quot;item&quot;'>
+          <b:loop values='data:posts' var='post'>
+            <b:include data='post' name='postFull'/>
+          </b:loop>
+        <b:elseif cond='data:blog.pageType == &quot;static_page&quot;'/>
+          <b:loop values='data:posts' var='post'>
+            <b:include data='post' name='postPage'/>
+          </b:loop>
+        <b:else/>
+          <b:include name='indexView'/>
+        </b:if>
+      </b:includable>
+
+      <b:includable id='indexView'>
+        <section class='pf-work' id='work'>
+          <div class='wrap'>
+            <div class='pf-head'>
+              <h2 data-ar='أعمال مختارة' data-en='Selected work'>أعمال مختارة</h2>
+              <span data-ar='مشاريع اشتغلت عليها' data-en='Projects I built'>مشاريع اشتغلت عليها</span>
+            </div>
+            <div class='pf-grid'>
+              <b:loop values='data:posts' var='post'>
+                <b:include data='post' name='card'/>
+              </b:loop>
+            </div>
+            <b:include name='pager'/>
+          </div>
+        </section>
+      </b:includable>
+
+      <b:includable id='card' var='post'>
+        <a class='pf-card' expr:href='data:post.url'>
+          <b:if cond='data:post.featuredImage'>
+            <img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/>
+          <b:else/>
+            <div class='pf-ph'><span><data:blog.title/></span></div>
+          </b:if>
+          <div class='pf-card-b'>
+            <h3><data:post.title/></h3>
+            <p><data:post.snippets.short/></p>
+          </div>
+        </a>
+      </b:includable>
+
+      <b:includable id='pager'>
+        <div class='pager'>
+          <b:if cond='data:newerPageUrl'>
+            <a expr:href='data:newerPageUrl' rel='prev'><span data-ar='الأحدث' data-en='Newer'>الأحدث</span></a>
+          </b:if>
+          <b:if cond='data:olderPageUrl'>
+            <a expr:href='data:olderPageUrl' rel='next'><span data-ar='أقدم' data-en='Older'>أقدم</span></a>
+          </b:if>
+        </div>
+      </b:includable>
+
+      <b:includable id='postFull' var='post'>
+        <article class='pf-case'>
+          <div class='wrap pf-case-head'>
+            <b:loop values='data:post.labels' var='label' index='li'>
+              <b:if cond='data:li == 0'>
+                <a class='kicker' expr:href='data:label.url'><data:label.name/></a>
+              </b:if>
+            </b:loop>
+            <h1><data:post.title/></h1>
+            <p class='pf-line'><data:post.snippets.short/></p>
+          </div>
+          <b:if cond='data:post.featuredImage'>
+            <div class='pf-cover'><img expr:alt='data:post.title' expr:src='data:post.featuredImage'/></div>
+          </b:if>
+          <div class='pf-body post-body'><data:post.body/></div>
+          <div class='wrap' style='max-width:760px;margin:40px auto 0;padding:0 20px'>
+            <b:include name='pager'/>
+          </div>
+        </article>
+      </b:includable>
+
+      <b:includable id='postPage' var='post'>
+        <article class='pf-case'>
+          <div class='wrap pf-case-head'><h1><data:post.title/></h1></div>
+          <div class='pf-body post-body'><data:post.body/></div>
+        </article>
+      </b:includable>
+    </b:widget>
+  </b:section>
+
+  <section class='pf-contact' id='contact'>
+    <div class='wrap pf-contact-in'>
+      <div>
+        <h2 data-ar='عندك مشروع؟' data-en='Have a project?'>عندك مشروع؟</h2>
+        <p data-ar='ابعت الفكرة في سطرين، وأرد عليك في نفس اليوم بخطة وموعد تسليم.' data-en='Send the idea in two lines and I will reply the same day with a plan and a delivery date.'>ابعت الفكرة في سطرين، وأرد عليك في نفس اليوم بخطة وموعد تسليم.</p>
+      </div>
+      <a class='pf-btn pf-btn--light' expr:href='data:blog.homepageUrl + &quot;p/contact.html&quot;'><span data-ar='ابدأ مشروع' data-en='Start a project'>ابدأ مشروع</span></a>
+    </div>
+  </section>
+
+  <section class='pf-foot-strip'>
+    <div class='wrap'>
+      <b:section class='pf-widgets' id='sidebar-right-1' showaddelement='yes'>
+        <b:widget id='Profile1' locked='false' title='من أنا' type='Profile'/>
+        <b:widget id='Label1' locked='false' title='الأقسام' type='Label'/>
+        <b:widget id='BlogArchive1' locked='false' title='الأرشيف' type='BlogArchive'/>
+      </b:section>
+    </div>
+  </section>
+
 </main>
 
 <footer class='site-footer'>
