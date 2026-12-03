@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.3.0' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale.language' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='UTF-8'/>
+  <meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
+  <b:include data='blog' name='all-head-content'/>
+  <b:if cond='data:blog.pageType == &quot;index&quot;'>
+    <title><data:blog.pageTitle/></title>
+  <b:else/>
+    <title><data:blog.pageName/> — <data:blog.title/></title>
+  </b:if>
+  <b:if cond='data:blog.metaDescription'>
+    <meta expr:content='data:blog.metaDescription' name='description'/>
+  </b:if>
+  <meta expr:content='&quot;#0a0f10&quot;' name='theme-color'/>
+  <link expr:href='data:blog.canonicalUrl' rel='canonical'/>
+  <link href='https://fonts.googleapis.com' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+  <link href='https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap' rel='stylesheet'/>
+  <b:skin><![CDATA[
+/* Shifra - developer and technology blog theme.
+   Arabic RTL first, English switch. Original code. (c) VIZORA */
+
+:root{--bg:#0a0f10;--card:#101719;--line:#1e2a2c;--txt:#e7f2ee;--mut:#7d928f;--ac:#4ade80;--ac2:#4ade802;--r:8px;--font:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;--fh:'IBM Plex Sans Arabic',var(--font)}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:var(--font);font-size:15.5px;line-height:1.75;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-family:'Space Grotesk','IBM Plex Sans Arabic',system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--fh);line-height:1.35;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.hd{position:sticky;top:0;z-index:50;background:rgba(10,15,16,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.hd-in{display:flex;align-items:center;gap:14px;height:60px}
+.brand{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.brand svg{width:32px;height:32px}
+.hs{display:block;min-width:0}
+.hs .widget{margin:0}
+.hs h1,.hs h2,.hs h3,.hs .title,.hs p{margin:0;font-family:var(--fh);font-weight:800;font-size:19px;letter-spacing:.06em;color:#e7f2ee;text-transform:uppercase}
+.hs a{color:inherit}.hs .description{display:none}
+.search{position:relative;flex:1 1 auto;max-width:440px;margin:0}
+.search svg{position:absolute;inset-inline-start:12px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--mut);pointer-events:none}
+.search input{width:100%;background:#0f1719;border:1px solid var(--line);border-radius:8pxpill;padding:9px 38px 9px 14px;color:var(--txt);font:inherit;font-size:13.5px;outline:none}
+.search input::placeholder{color:var(--mut)}
+.search input:focus{border-color:var(--ac)}
+.lang{display:flex;gap:3px;background:#0f1719;border:1px solid var(--line);border-radius:8pxpill;padding:3px;flex:0 0 auto}
+.lang button{border:0;background:transparent;color:var(--mut);font:inherit;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:8pxpill;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ac);color:#04120a}
+.catsrow{padding-bottom:8px}
+.cats .widget{margin:0}
+.cats .widget-content{display:flex;gap:8px;overflow-x:auto;padding:2px 0 4px;scrollbar-width:none}
+.cats .widget-content::-webkit-scrollbar{display:none}
+.cats h2,.cats h3,.cats .title{display:none}
+.cats ul{display:flex;gap:8px;list-style:none;margin:0;padding:0}
+.cats li a{display:block;white-space:nowrap;padding:5px 13px;border-radius:8pxpill;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:#9fb8b4;background:#9fb8b4bg}
+.cats li a:hover{border-color:var(--ac);color:var(--ac)}
+.ad{margin:16px 0;text-align:center}
+.ad .widget{margin:0}
+.adslot{border:1px dashed #243436;border-radius:var(--r);padding:22px 10px;text-align:center;color:var(--mut);font-size:13px;margin:22px 0}
+.sect-title{display:flex;align-items:center;gap:9px;font-size:17px;font-weight:800;margin:22px 0 14px;color:var(--txt)}
+.sect-title:before{content:"";width:4px;height:18px;border-radius:3px;background:var(--ac)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(1,1fr);align-items:start}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.18s;position:relative}
+.card:hover{transform:translateY(-3px);border-color:#2b3f42;box-shadow:none}
+.card figure{margin:0;position:relative;overflow:hidden;background:#0d1416;aspect-ratio:8pxatio}
+.card img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover img{transform:scale(1.04)}
+.card .tag{position:absolute;inset-inline-start:9px;top:9px;font-size:11.5px;font-weight:800;padding:3px 10px;border-radius:8pxpill;background:rgba(74,222,128,.14);color:#4ade80;backdrop-filter:blur(6px)}
+.card .body{padding:0 0 0 0;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:18px;font-weight:800;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .snip{margin:0;color:var(--mut);font-size:13px;line-height:1.65;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:8px;font-size:11.5px;color:var(--mut);letter-spacing:.02em}
+.card .more{color:var(--ac);font-weight:800}
+.pager{display:flex;justify-content:center;gap:10px;margin:26px 0}
+.pager a{padding:9px 22px;border:1px solid var(--line);border-radius:8pxpill;font-size:13px;font-weight:700;background:var(--card)}
+.pager a:hover{border-color:var(--ac);color:var(--ac)}
+.crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;color:var(--mut);margin:18px 0 10px}
+.crumbs a:hover{color:var(--ac)}
+.crumbs .here{color:var(--txt);opacity:.8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60%}
+.post{max-width:760px;margin:0 auto}
+h1.pt{font-size:36px;font-weight:900;line-height:1.3;letter-spacing:0;margin:6px 0 10px}
+.pmeta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:12.5px;color:var(--mut);padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.pmeta .chip{border:1px solid var(--line);border-radius:8pxpill;padding:2px 10px;color:var(--ac);font-weight:700}
+.pmeta .au:before{content:"✍ ";opacity:.7}
+.phero{margin:0 0 22px;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.post-body{font-size:16.5px;line-height:1.95;color:16.5pxcol}
+.post-body p{margin:0 0 1.1em}
+.post-body h2,.post-body h3{margin:1.6em 0 .6em;font-size:1.35em}
+.post-body img{border-radius:calc(var(--r) - 4px);margin:1.2em auto;height:auto}
+.post-body a{color:var(--ac);text-decoration:underline;text-underline-offset:3px}
+.post-body ul,.post-body ol{padding-inline-start:1.4em;margin:0 0 1.1em}
+.post-body li{margin:.35em 0}
+.post-body blockquote{margin:1.4em 0;padding:14px 18px;border-inline-start:4px solid var(--ac);background:#101a1c;border-radius:0 var(--r) var(--r) 0;color:inherit}
+.post-body iframe{max-width:100%;border:0;border-radius:calc(var(--r) - 6px)}
+.post-body pre,.post-body code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px}
+.post-body pre{background:#0c1214;border:1px solid var(--line);border-radius:calc(var(--r) - 4px);padding:14px 16px;overflow:auto;direction:ltr;text-align:left}
+.post-body table{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:14px}
+.post-body th,.post-body td{border:1px solid var(--line);padding:9px 12px;text-align:start}
+.post-body th{background:#101a1c}
+.share{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 8px}
+.share button{border:1px solid var(--line);background:var(--card);color:var(--txt);font:inherit;font-size:12.5px;font-weight:700;padding:7px 14px;border-radius:8pxpill;cursor:pointer}
+.share button:hover{border-color:var(--ac);color:var(--ac)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
+.tags a{font-size:12px;padding:4px 11px;border-radius:8pxpill;background:#101a1c;color:var(--mut)}
+.tags a:hover{color:var(--ac)}
+.comments{margin-top:28px}
+.foot{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 30px;background:#080c0d}
+.fb{display:flex;flex-wrap:wrap;align-items:center;gap:16px;font-size:13px;color:var(--mut)}
+.fb .pages .widget{margin:0}
+.fb ul{display:flex;gap:14px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.fb a:hover{color:var(--ac)}
+.attribution{font-size:11.5px;opacity:.55;margin-inline-start:auto}
+.attribution .widget{margin:0}
+.tabbar{display:none}
+@media(max-width:820px){
+  .wrap{padding:0 14px}
+  .hd-in{height:56px;gap:10px}
+  .brand svg{width:28px;height:28px}
+  .hs h1,.hs h2,.hs h3,.hs .title{font-size:15px;letter-spacing:0}
+  .search{max-width:none}
+  .grid{grid-template-columns:repeat(1,1fr);gap:12px}
+  .card h3{font-size:14.5px}
+  h1.pt{font-size:26px}
+  .post-body{font-size:15.5px}
+  .tabbar{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:60;background:rgba(10,15,16,.92);border-top:1px solid var(--line);padding:5px 6px calc(5px + env(safe-area-inset-bottom));backdrop-filter:blur(14px)}
+  .tabbar a{flex:1;text-align:center;font-size:11px;font-weight:700;color:var(--mut);padding:5px 0}
+  .tabbar a b{display:block;font-size:17px;line-height:1.2}
+  body{padding-bottom:62px}
+  .foot{margin-top:26px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.card:hover{transform:none}}
+
+.grid.mode-rows{grid-template-columns:1fr;gap:10px;counter-reset:r}
+.grid.mode-rows .card{flex-direction:row;align-items:stretch;gap:0;border-radius:8px}
+.grid.mode-rows .card figure{flex:0 0 210px;width:210px;aspect-ratio:16/10;border-inline-end:1px solid var(--line)}
+.grid.mode-rows .card .body{padding:12px 16px;counter-increment:r;position:relative}
+.grid.mode-rows .card .body:before{content:counter(r,decimal-leading-zero);font-family:'Space Grotesk',monospace;font-size:11.5px;color:var(--ac);letter-spacing:.14em;display:block;margin-bottom:2px}
+.grid.mode-rows .card .tag{position:static;display:inline-block;align-self:flex-start;margin-bottom:6px;padding:1px 8px;border:1px solid #24363a;font-family:'Space Grotesk',monospace;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;border-radius:4px}
+.grid.mode-rows .card h3{font-size:19px;-webkit-line-clamp:2}
+.grid.mode-rows .card .snip{-webkit-line-clamp:2;font-size:13.5px}
+.grid.mode-rows .card .meta{font-family:'Space Grotesk',monospace;font-size:11px;letter-spacing:.08em}
+.first-page .card:first-child{border-color:#2a4a3c}
+.first-page .card:first-child figure{flex:0 0 46%}
+.first-page .card:first-child h3{font-size:clamp(22px,2.6vw,30px);-webkit-line-clamp:3}
+h1.pt{font-size:clamp(26px,3.4vw,40px);letter-spacing:-.01em}
+.post-body h2,.post-body h3{font-family:'IBM Plex Sans Arabic',sans-serif}
+.post-body h2:before{content:"# ";color:var(--ac);font-family:'Space Grotesk',monospace}
+.post-body blockquote{border-inline-start-color:var(--ac2)}
+.pmeta,.crumbs,.share button{font-family:'Space Grotesk','IBM Plex Sans Arabic',monospace;letter-spacing:.04em}
+@media(max-width:820px){.grid.mode-rows .card figure{flex:0 0 132px;width:132px;aspect-ratio:1/1}.grid.mode-rows .card h3{font-size:15.5px}.grid.mode-rows .card .snip{display:none}.first-page .card:first-child{flex-direction:column}.first-page .card:first-child figure{flex:none;width:100%;aspect-ratio:16/9}}
+
+]]></b:skin>
+</head>
+<body>
+<header class='hd'>
+  <div class='wrap hd-in'>
+    <a class='brand' expr:href='data:blog.homepageUrl' aria-label='Home'>
+      <svg viewBox='0 0 48 48' aria-hidden='true' fill='none' stroke='currentColor' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'><path d='M17 14 8 24l9 10'/><path d='M31 14l9 10-9 10'/><path d='M27 10 21 38'/></svg>
+    </a>
+    <b:section class='hs' id='header' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Header1' locked='true' title='Blog Title' type='Header'/>
+    </b:section>
+    <form class='search' action='/search' method='get' role='search'>
+      <svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'><circle cx='11' cy='11' r='7'/><path d='m20 20-3.2-3.2'/></svg>
+      <input aria-label='Search' data-ph-ar='ابحث في المقالات...' data-ph-en='Search articles...' name='q' placeholder='ابحث في المقالات...' type='search' autocomplete='off'/>
+    </form>
+    <div aria-label='Language' class='lang' role='group'>
+      <button aria-pressed='true' data-lang='ar' type='button'>عربي</button>
+      <button aria-pressed='false' data-lang='en' type='button'>EN</button>
+    </div>
+  </div>
+  <div class='wrap catsrow'>
+    <b:section class='cats' id='cats' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Label1' locked='false' title='المواضيع' type='Label'/>
+    </b:section>
+  </div>
+</header>
+
+<div class='wrap'>
+  <b:section class='ad' id='ad-top' showaddelement='yes'/>
+  <main id='main-wrap'>
+  <b:section id='main' showaddelement='no'>
+    <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
+      <b:includable id='main' var='top'>
+        <b:if cond='data:blog.pageType == &quot;item&quot; or data:blog.pageType == &quot;static_page&quot;'>
+          <b:loop values='data:posts' var='post'>
+            <article class='post' expr:data-label='data:post.labels ? data:post.labels[0].name : &quot;&quot;'>
+              <nav aria-label='breadcrumb' class='crumbs'>
+                <a expr:href='data:blog.homepageUrl'><span data-ar='الرئيسية' data-en='Home'>الرئيسية</span></a>
+                <b:if cond='data:post.labels'>
+                  <b:loop values='data:post.labels' var='label' index='li'>
+                    <b:if cond='data:li == 0'><span class='sep'>›</span><a expr:href='data:label.url'><data:label.name/></a></b:if>
+                  </b:loop>
+                </b:if>
+                <span class='sep'>›</span><span class='here'><data:post.title/></span>
+              </nav>
+              <h1 class='pt'><data:post.title/></h1>
+              <div class='pmeta'>
+                <time><data:post.timestamp/></time>
+                <b:if cond='data:post.author.name'><span class='au'><data:post.author.name/></span></b:if>
+                <b:if cond='data:post.labels'><b:loop values='data:post.labels' var='label' index='li'><b:if cond='data:li == 0'><a class='chip' expr:href='data:label.url'><data:label.name/></a></b:if></b:loop></b:if>
+              </div>
+              <b:if cond='data:post.featuredImage'>
+                <figure class='phero'><img expr:alt='data:post.title' expr:src='data:post.featuredImage'/></figure>
+              </b:if>
+              <div class='post-body' id='postBody'><data:post.body/></div>
+              <div class='share'>
+                <button data-net='wa' type='button'>واتساب</button>
+                <button data-net='x' type='button'>X</button>
+                <button data-net='fb' type='button'>فيسبوك</button>
+                <button data-net='copy' type='button' data-ar='نسخ الرابط' data-en='Copy link'>نسخ الرابط</button>
+              </div>
+              <div class='adslot' id='ad-post'><span data-ar='مساحة إعلانية' data-en='Ad space'>مساحة إعلانية</span></div>
+              <b:if cond='data:post.labels'>
+                <div class='tags'><b:loop values='data:post.labels' var='label'><a expr:href='data:label.url' rel='tag'><data:label.name/></a></b:loop></div>
+              </b:if>
+              <h2 class='sect-title' data-ar='مقالات ذات صلة' data-en='Related posts'>مقالات ذات صلة</h2>
+              <div id='related'></div>
+              <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                <b:include data='post' name='comments'/>
+              </b:if>
+            </article>
+          </b:loop>
+        <b:else/>
+          <b:if cond='data:blog.searchLabel'><h2 class='sect-title'><data:blog.searchLabel/></h2>
+          <b:elseif cond='data:blog.searchQuery'/><h2 class='sect-title'><span data-ar='نتائج البحث' data-en='Search results'>نتائج البحث</span>: <data:blog.searchQuery/></h2>
+          <b:else/><h2 class='sect-title' data-ar='أحدث المقالات' data-en='Latest posts'>أحدث المقالات</h2></b:if>
+          <div expr:class='&quot;grid mode-rows&quot; + (data:newerPageUrl or data:blog.searchLabel or data:blog.searchQuery ? &quot;&quot; : &quot; first-page&quot;)'>
+<b:with value='data:posts any (p =&gt; p.labels any (l =&gt; l.name == &quot;تقنية&quot;))' var='ok'>
+<b:with value='data:ok and !data:blog.searchLabel and !data:blog.searchQuery' var='filt'>
+            <b:loop values='data:posts' var='post'>
+<b:if cond='!data:filt or data:post.labels any (l =&gt; l.name == &quot;تقنية&quot;)'>
+              <a class='card' expr:href='data:post.url'>
+                <figure>
+                  <b:if cond='data:post.featuredImage'><img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/></b:if>
+                </figure>
+                <div class='body'>
+                  <b:if cond='data:post.labels'><b:loop values='data:post.labels' var='label' index='li'><b:if cond='data:li == 0'><span class='tag'><data:label.name/></span></b:if></b:loop></b:if>
+                  <h3><data:post.title/></h3>
+                  <p class='snip'><data:post.snippets.short/></p>
+                  <div class='meta'><time><data:post.timestamp/></time><span class='more' data-ar='اقرأ' data-en='Read'>اقرأ</span></div>
+                </div>
+              </a>
+</b:if>
+            </b:loop>
+</b:with>
+</b:with>
+          </div>
+          <b:include name='pager'/>
+        </b:if>
+      </b:includable>
+      <b:includable id='pager'>
+        <div class='pager'>
+          <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl' rel='prev'><span data-ar='الأحدث' data-en='Newer'>الأحدث</span></a></b:if>
+          <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl' rel='next'><span data-ar='أقدم' data-en='Older'>أقدم</span></a></b:if>
+        </div>
+      </b:includable>
+    </b:widget>
+  </b:section>
+  </main>
+</div>
+
+<footer class='foot'>
+  <div class='wrap fb'>
+    <span class='cr'>© <span class='js-year'></span> <data:blog.title/></span>
+    <b:section class='pages' id='footer-1' maxwidgets='1' showaddelement='no'>
+      <b:widget id='PageList1' locked='false' title='' type='PageList'/>
+    </b:section>
+    <a expr:href='data:blog.homepageUrl + &quot;sitemap.xml&quot;'><span data-ar='خريطة الموقع' data-en='Sitemap'>خريطة الموقع</span></a>
+    <b:section class='attribution' id='attribution' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Attribution1' locked='false' title='' type='Attribution'/>
+    </b:section>
+  </div>
+</footer>
+<nav class='tabbar'>
+  <a expr:href='data:blog.homepageUrl'><b>⌂</b><span data-ar='الرئيسية' data-en='Home'>الرئيسية</span></a>
+  <a href='#' id='tabSearch'><b>⌕</b><span data-ar='بحث' data-en='Search'>بحث</span></a>
+  <a href='#' id='tabTop'><b>↑</b><span data-ar='للأعلى' data-en='Top'>للأعلى</span></a>
+</nav>
+
+<script>//<![CDATA[
+(function(){
+  var d=document,root=d.documentElement,K='shifra-lang';
+  function setLang(l){
+    root.setAttribute('lang',l);root.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var e=d.querySelectorAll('[data-ar]');
+    for(var i=0;i<e.length;i++){e[i].textContent=e[i].getAttribute('data-'+l)||e[i].textContent;}
+    var p=d.querySelector('[data-ph-ar]');if(p)p.placeholder=p.getAttribute('data-ph-'+l);
+    var b=d.querySelectorAll('.lang button');
+    for(var j=0;j<b.length;j++){b[j].setAttribute('aria-pressed',b[j].getAttribute('data-lang')===l?'true':'false');}
+    try{localStorage.setItem(K,l);}catch(x){}
+  }
+  var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(x){}
+  setLang(s);
+  var bs=d.querySelectorAll('.lang button');
+  for(var n=0;n<bs.length;n++){bs[n].addEventListener('click',function(){setLang(this.getAttribute('data-lang'));});}
+  var y=d.querySelector('.js-year');if(y)y.textContent=new Date().getFullYear();
+  var st=d.getElementById('tabSearch');if(st)st.addEventListener('click',function(e){e.preventDefault();window.scrollTo(0,0);d.querySelector('.search input').focus();});
+  var tp=d.getElementById('tabTop');if(tp)tp.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});});
+  function ld(o){var s=d.createElement('script');s.type='application/ld+json';s.text=JSON.stringify(o);d.head.appendChild(s);}
+  var home=location.origin+'/';
+  ld({'@context':'https://schema.org','@type':'WebSite',name:d.title,url:home,potentialAction:{'@type':'SearchAction',target:home+'search?q={q}','query-input':'required name=q'}});
+  var art=d.querySelector('.post');
+  if(art){
+    var lab=art.getAttribute('data-label'),h=art.querySelector('h1.pt'),h1=h?h.textContent:'';
+    var img=art.querySelector('.phero img');
+    var items=[{'@type':'ListItem',position:1,name:'Home',item:home}];
+    if(lab)items.push({'@type':'ListItem',position:2,name:lab,item:home+'search/label/'+encodeURIComponent(lab)});
+    items.push({'@type':'ListItem',position:items.length+1,name:h1,item:location.href});
+    ld({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:items});
+    ld({'@context':'https://schema.org','@type':'BlogPosting',headline:h1,url:location.href,image:img?img.src:undefined,inLanguage:root.lang,articleSection:lab||undefined});
+    var u=encodeURIComponent(location.href),t=encodeURIComponent(h1);
+    var map={wa:'https://wa.me/?text='+t+'%20'+u,x:'https://twitter.com/intent/tweet?text='+t+'&url='+u,fb:'https://www.facebook.com/sharer/sharer.php?u='+u};
+    var sb=d.querySelectorAll('.share button');
+    for(var i=0;i<sb.length;i++){sb[i].addEventListener('click',function(){
+      var n2=this.getAttribute('data-net');
+      if(n2==='copy'){if(navigator.clipboard){navigator.clipboard.writeText(location.href);}this.textContent='✓';return;}
+      window.open(map[n2],'_blank','noopener');
+    });}
+    if(lab){
+      fetch('/feeds/posts/default/-/'+encodeURIComponent(lab)+'?alt=json&max-results=9').then(function(r){return r.json();}).then(function(j){
+        var es=(j.feed&&j.feed.entry)||[],out='';
+        for(var i2=0;i2<es.length&&i2<8;i2++){
+          var e=es[i2],url='';for(var k=0;k<e.link.length;k++){if(e.link[k].rel==='alternate')url=e.link[k].href;}
+          if(url===location.href)continue;
+          var ti=e.title.$t,im=e['media$thumbnail']?e['media$thumbnail'].url.replace(/\/s\d+(-c)?\//,'/w400-h300-c/'):'';
+          out+='<a class="card" href="'+url+'"><figure>'+(im?'<img loading="lazy" alt="" src="'+im+'"/>':'')+'</figure><div class="body"><h3>'+ti.replace(/</g,'&lt;')+'</h3></div></a>';
+        }
+        var box=d.getElementById('related');if(box&&out)box.innerHTML='<div class="grid mode-rows small">'+out+'</div>';
+      }).catch(function(){});
+    }
+  }
+})();
+//]]></script>
+</body>
+</html>
