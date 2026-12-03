@@ -13,7 +13,7 @@ A dark, neon theme for a browser-games portal or a gaming blog. Built so a game 
 - Game pages: title, "play free, no download" line, then the post body where the embed sits. `iframe` inside a post is styled as a 16:9 frame with a neon edge, so an embedded game looks like part of the page.
 - Sidebar: call-to-action box, most played, categories.
 
-| Game page | Phone |
+| End of page | Phone |
 |---|---|
 | ![end of page](screenshot-cta-desktop.png) | ![mobile](screenshot-home-mobile.png) |
 

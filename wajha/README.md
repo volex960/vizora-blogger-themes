@@ -14,7 +14,7 @@ A light, editorial portfolio: your name at the top, a statement, selected work, 
 - Light/dark toggle and the AR/EN switch in the top bar.
 - Project pages: title, client/date/type meta row, full-bleed cover, long-form body, tags, share, comments.
 
-| Project page | Phone |
+| End of page | Phone |
 |---|---|
 | ![end of page](screenshot-cta-desktop.png) | ![mobile](screenshot-home-mobile.png) |
 
