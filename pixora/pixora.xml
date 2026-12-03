@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.3.0' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale.language' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+  <meta charset='UTF-8'/>
+  <meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
+  <b:include data='blog' name='all-head-content'/>
+  <b:if cond='data:blog.pageType == &quot;index&quot;'>
+    <title><data:blog.pageTitle/></title>
+  <b:else/>
+    <title><data:blog.pageName/> — <data:blog.title/></title>
+  </b:if>
+  <b:if cond='data:blog.metaDescription'>
+    <meta expr:content='data:blog.metaDescription' name='description'/>
+  </b:if>
+  <meta content='#06070c' name='theme-color'/>
+  <link expr:href='data:blog.canonicalUrl' rel='canonical'/>
+  <link href='https://fonts.googleapis.com' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+  <link href='https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;family=Outfit:wght@600;800&amp;display=swap' rel='stylesheet'/>
+  <b:skin><![CDATA[
+/* PIXORA Games - Blogger theme for game portals and game review sites.
+   Arabic RTL first, English switch. Dark, fast, no external JS libraries. (c) VIZORA */
+:root{--bg:#06070c;--card:#11141e;--card2:#161a26;--line:rgba(255,255,255,.08);--txt:#eef1f8;--mut:#8b93a8;--brand:#7c5cff;--cy:#22d3ee;--pink:#ff4d9d;--gold:#ffc247;--grad:linear-gradient(135deg,#8b5cff 0%,#5b7cff 45%,#22d3ee 100%);--r:18px}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:15px;line-height:1.6;min-height:100vh;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+html[lang=en] body{font-family:'Outfit','Cairo',system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(900px 500px at 88% -8%,rgba(124,92,255,.2),transparent 62%),radial-gradient(760px 460px at 4% 2%,rgba(34,211,238,.13),transparent 60%),radial-gradient(700px 700px at 50% 118%,rgba(255,77,157,.1),transparent 65%)}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.pg-wrap{position:relative;z-index:1;width:100%;max-width:1360px;margin-inline:auto;padding-inline:clamp(14px,3vw,34px)}
+.no-items{display:none}
+.attribution,.Attribution,#attribution{display:none!important}
+/* header */
+.pg-head{position:sticky;top:0;z-index:50;height:66px;display:flex;align-items:center;background:rgba(6,7,12,.78);backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid var(--line)}
+.pg-head .pg-wrap{display:flex;align-items:center;gap:clamp(10px,2vw,22px)}
+.pg-brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.pg-brand svg{width:34px;height:34px;filter:drop-shadow(0 4px 14px rgba(124,92,255,.55))}
+.pg-hs{display:block}
+.pg-hs .widget{margin:0}
+.pg-hs h1,.pg-hs h3,.pg-hs p,.pg-hs .title{margin:0;font-family:'Outfit',sans-serif;font-weight:800;font-size:20px;letter-spacing:.14em;background:linear-gradient(120deg,#fff 10%,#c9d4ff 40%,#7fe6ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent;text-transform:uppercase}
+.pg-hs a{color:inherit}.pg-hs .description{display:none}
+.pg-search{position:relative;flex:1 1 auto;max-width:520px;margin:0}
+.pg-search input{width:100%;height:42px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--txt);padding-inline:44px 16px;font:inherit;font-size:14.5px}
+.pg-search input:focus{outline:none;border-color:rgba(124,92,255,.6);box-shadow:0 0 0 4px rgba(124,92,255,.14)}
+.pg-search svg{position:absolute;inset-inline-start:15px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--mut);pointer-events:none}
+.pg-lang{margin-inline-start:auto;display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(255,255,255,.05)}
+.pg-lang button{padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;color:var(--mut)}
+.pg-lang button[aria-pressed=true]{background:var(--grad);color:#fff}
+/* chips */
+.pg-cats{padding-top:18px}
+.pg-cats .widget{margin:0}.pg-cats h2,.pg-cats h3{display:none}
+.pg-cats ul{list-style:none;margin:0;padding:0 0 6px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.pg-cats ul::-webkit-scrollbar{display:none}
+.pg-cats li{flex:0 0 auto}
+.pg-cats li a{display:flex;gap:8px;align-items:center;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.055);border:1px solid var(--line);font-weight:700;font-size:14px;color:#cfd6ea;transition:.18s;white-space:nowrap}
+.pg-cats li a:hover,.pg-cats li.selected a{background:var(--grad);border-color:transparent;color:#fff}
+.pg-cats .label-size,.pg-cats .cloud-label-widget-content{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto}
+.pg-cats .list-label-widget-content ul{flex-wrap:nowrap}
+.pg-cats li span[dir]{opacity:.55;font-size:12px}
+.pg-ad{margin:16px 0;text-align:center}
+.pg-ad .widget{margin:0}
+.pg-adslot{border:1px dashed rgba(139,92,255,.35);border-radius:14px;padding:26px 10px;color:#7b83a8;font-size:13px}
+/* grid */
+.pg-title{display:flex;align-items:center;gap:12px;margin:26px 0 14px;font-size:22px;font-weight:800}
+.pg-title:before{content:"";width:6px;height:24px;border-radius:4px;background:var(--grad)}
+.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.pg-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.2s;display:flex;flex-direction:column}
+.pg-card:hover{transform:translateY(-4px);border-color:rgba(124,92,255,.5);box-shadow:0 18px 44px -18px rgba(124,92,255,.65)}
+.pg-card figure{margin:0;aspect-ratio:4/3;background:linear-gradient(135deg,#1a1d2e,#0d0f19);overflow:hidden;position:relative}
+.pg-card img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.pg-card:hover img{transform:scale(1.07)}
+.pg-card .play{position:absolute;inset-inline-end:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:var(--grad);display:grid;place-items:center;opacity:0;transform:translateY(6px);transition:.2s}
+.pg-card:hover .play{opacity:1;transform:none}
+.pg-card .play:after{content:"";border:7px solid transparent;border-inline-start:11px solid #fff;margin-inline-start:-3px}
+.pg-card .tag{position:absolute;inset-inline-start:10px;top:10px;padding:3px 12px;border-radius:999px;background:rgba(6,7,12,.7);backdrop-filter:blur(8px);font-size:12px;font-weight:700;border:1px solid var(--line)}
+.pg-card .body{padding:12px 14px 14px}
+.pg-card h3{margin:0;font-size:15.5px;line-height:1.5;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pg-card .meta{display:flex;justify-content:space-between;margin-top:6px;font-size:12.5px;color:var(--mut)}
+.pg-card .meta b{color:var(--gold);font-weight:700}
+.pg-card p{display:none}
+.first-page .pg-card:first-child{grid-column:1/-1;min-height:clamp(320px,42vw,470px);justify-content:flex-end;border-radius:26px;box-shadow:0 40px 90px -50px rgba(124,92,255,.85)}
+.first-page .pg-card:first-child figure{position:absolute;inset:0;aspect-ratio:auto}
+.first-page .pg-card:first-child:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,7,12,.1) 0%,rgba(6,7,12,.55) 55%,rgba(6,7,12,.95) 100%)}
+.first-page .pg-card:first-child .body{position:relative;z-index:2;padding:clamp(18px,3vw,38px);max-width:760px}
+.first-page .pg-card:first-child h3{font-size:clamp(24px,4vw,44px);line-height:1.3;font-weight:900;-webkit-line-clamp:3}
+.first-page .pg-card:first-child p{display:block;margin:10px 0 0;color:#c9d0e3;font-size:clamp(14px,1.6vw,17px);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.first-page .pg-card:first-child .meta{justify-content:flex-start;gap:14px;margin-top:16px}
+.first-page .pg-card:first-child .meta .go{display:inline-flex;align-items:center;gap:8px;padding:10px 26px;border-radius:999px;background:var(--grad);color:#fff;font-weight:800;font-size:15px;box-shadow:0 10px 30px -8px rgba(124,92,255,.8)}
+.first-page .pg-card:first-child .play,.first-page .pg-card:first-child .meta b{display:none}
+.first-page .pg-card:first-child .tag{z-index:2}
+.pg-card .go{display:none}
+.pager{display:flex;justify-content:center;gap:10px;margin:30px 0}
+.pager a{padding:10px 26px;border-radius:999px;background:var(--card2);border:1px solid var(--line);font-weight:700}
+.pager a:hover{background:var(--grad);border-color:transparent}
+.pg-empty{padding:60px 0;text-align:center;color:var(--mut)}
+/* game page */
+.pg-crumbs{display:flex;flex-wrap:wrap;gap:6px;margin:22px 0 10px;font-size:13px;color:var(--mut)}
+.pg-crumbs a:hover{color:var(--cy)}
+.pg-game h1{margin:0 0 8px;font-size:clamp(24px,3.6vw,38px);line-height:1.35;font-weight:900}
+.pg-game .m{display:flex;gap:14px;flex-wrap:wrap;color:var(--mut);font-size:13.5px;margin-bottom:16px}
+.pg-stage{border-radius:22px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 30px 80px -40px rgba(124,92,255,.7);position:relative}
+.pg-poster{display:none;width:100%;aspect-ratio:16/9;object-fit:cover}
+.pg-stage.nofr .pg-poster{display:block}
+.post-body{font-size:16.5px;line-height:1.95}
+.post-body iframe{display:block;width:100%;height:min(72vh,600px);border:0;background:#000}
+.post-body img{max-width:100%;height:auto;border-radius:12px}
+.pg-bar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.pg-bar button{padding:10px 22px;border-radius:999px;background:var(--card2);border:1px solid var(--line);font-weight:700;font-size:14px}
+.pg-bar button:hover{background:var(--grad);border-color:transparent}
+.pg-desc{margin:18px 0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(16px,2.4vw,28px)}
+.pg-desc h2{margin:0 0 8px;font-size:19px}
+.pg-tags{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.pg-tags a{padding:6px 16px;border-radius:999px;background:rgba(124,92,255,.15);border:1px solid rgba(124,92,255,.35);font-size:13px;font-weight:700}
+#pg-related .pg-grid{margin-bottom:20px}
+/* footer */
+.pg-foot{position:relative;z-index:1;margin-top:46px;border-top:1px solid var(--line);padding:26px 0 90px;color:var(--mut);font-size:14px}
+.pg-foot .pg-wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pg-foot .widget{margin:0}.pg-foot h3,.pg-foot h2{display:none}
+.pg-foot ul{list-style:none;display:flex;gap:18px;margin:0;padding:0;flex-wrap:wrap}
+.pg-foot a:hover{color:var(--cy)}
+.pg-fb{display:flex;align-items:center;gap:10px;font-family:'Outfit',sans-serif;font-weight:800;letter-spacing:.14em;color:var(--txt)}
+.pg-fb svg{width:26px;height:26px}
+.pg-tab{display:none}
+@media(max-width:700px){
+ .pg-head{height:60px}.pg-search{max-width:none}.pg-brand .pg-hs{display:none}
+ .pg-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+ .pg-card h3{font-size:14px}.pg-card .body{padding:10px 11px 12px}
+ .pg-lang button{padding:6px 10px}
+ .pg-tab{display:flex;position:fixed;bottom:0;inset-inline:0;z-index:60;background:rgba(10,12,20,.92);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+ .pg-tab a{flex:1;text-align:center;font-size:12px;font-weight:700;color:var(--mut);padding:6px 0}
+ .pg-tab a b{display:block;font-size:18px;line-height:1.2}
+ .first-page .pg-card:first-child{min-height:300px}
+}
+]]></b:skin>
+</head>
+<body>
+<header class='pg-head'>
+  <div class='pg-wrap'>
+    <a class='pg-brand' expr:href='data:blog.homepageUrl' aria-label='Home'>
+      <svg viewBox='0 0 512 512' aria-hidden='true'><defs><linearGradient id='pgl' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#8b5cff'/><stop offset='.55' stop-color='#5b7cff'/><stop offset='1' stop-color='#22d3ee'/></linearGradient></defs><rect x='16' y='16' width='480' height='480' rx='132' fill='url(#pgl)' opacity='.18'/><rect x='16' y='16' width='480' height='480' rx='132' fill='none' stroke='url(#pgl)' stroke-width='12'/><path d='M314 150 L314 362 L202 256 Z' fill='#fff'/><g fill='#fff'><rect x='122' y='150' width='34' height='34' rx='8'/><rect x='122' y='239' width='34' height='34' rx='8' opacity='.55'/><rect x='122' y='328' width='34' height='34' rx='8' opacity='.28'/></g></svg>
+    </a>
+    <b:section class='pg-hs' id='header' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Header1' locked='true' title='Blog Title' type='Header'/>
+    </b:section>
+    <form class='pg-search' action='/search' method='get' role='search'>
+      <svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.2' stroke-linecap='round'><circle cx='11' cy='11' r='7'/><path d='m20 20-3.2-3.2'/></svg>
+      <input aria-label='Search' data-ph-ar='ابحث عن لعبة...' data-ph-en='Search games...' name='q' placeholder='ابحث عن لعبة...' type='search' autocomplete='off'/>
+    </form>
+    <div aria-label='Language' class='pg-lang' role='group'>
+      <button aria-pressed='true' data-lang='ar' type='button'>عربي</button>
+      <button aria-pressed='false' data-lang='en' type='button'>EN</button>
+    </div>
+  </div>
+</header>
+
+<div class='pg-wrap'>
+  <b:section class='pg-cats' id='cats' maxwidgets='1' showaddelement='no'>
+    <b:widget id='Label1' locked='false' title='الأقسام' type='Label'/>
+  </b:section>
+  <b:section class='pg-ad' id='ad-top' showaddelement='yes'/>
+
+  <main id='pg-main'>
+  <b:section id='main' showaddelement='no'>
+    <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='2'>
+      <b:includable id='main' var='top'>
+        <b:if cond='data:blog.pageType == &quot;item&quot; or data:blog.pageType == &quot;static_page&quot;'>
+          <b:loop values='data:posts' var='post'>
+            <article class='pg-game' expr:data-label='data:post.labels ? data:post.labels[0].name : &quot;&quot;'>
+              <nav aria-label='breadcrumb' class='pg-crumbs'>
+                <a expr:href='data:blog.homepageUrl'><span data-ar='الرئيسية' data-en='Home'>الرئيسية</span></a>
+                <b:if cond='data:post.labels'>
+                  <b:loop values='data:post.labels' var='label' index='li'>
+                    <b:if cond='data:li == 0'><span>›</span> <a expr:href='data:label.url'><data:label.name/></a></b:if>
+                  </b:loop>
+                </b:if>
+                <span>›</span> <span><data:post.title/></span>
+              </nav>
+              <h1><data:post.title/></h1>
+              <b:if cond='data:blog.pageType == &quot;item&quot;'>
+                <div class='m'><time><data:post.timestamp/></time>
+                  <b:if cond='data:post.labels'><b:loop values='data:post.labels' var='label' index='li'><b:if cond='data:li == 0'><span>🎮 <data:label.name/></span></b:if></b:loop></b:if>
+                </div>
+              </b:if>
+              <div class='pg-stage nofr'>
+                <b:if cond='data:post.featuredImage'><img class='pg-poster' expr:alt='data:post.title' expr:src='data:post.featuredImage'/></b:if>
+                <div class='post-body' id='postBody'><data:post.body/></div>
+              </div>
+              <div class='pg-bar'>
+                <button id='pgFull' type='button' data-ar='ملء الشاشة' data-en='Fullscreen'>ملء الشاشة</button>
+                <button id='pgShare' type='button' data-ar='مشاركة' data-en='Share'>مشاركة</button>
+              </div>
+              <div class='pg-ad' id='ad-post'><div class='pg-adslot'><span data-ar='مساحة إعلانية' data-en='Ad space'>مساحة إعلانية</span></div></div>
+              <b:if cond='data:post.labels'>
+                <div class='pg-tags'><b:loop values='data:post.labels' var='label'><a expr:href='data:label.url' rel='tag'><data:label.name/></a></b:loop></div>
+              </b:if>
+              <h2 class='pg-title' data-ar='ألعاب مشابهة' data-en='Related games'>ألعاب مشابهة</h2>
+              <div id='pg-related'></div>
+            </article>
+          </b:loop>
+        <b:else/>
+          <b:if cond='data:blog.searchLabel'><h2 class='pg-title'><data:blog.searchLabel/></h2>
+          <b:elseif cond='data:blog.searchQuery'/><h2 class='pg-title'><span data-ar='نتائج البحث' data-en='Search results'>نتائج البحث</span>: <data:blog.searchQuery/></h2>
+          <b:else/><h2 class='pg-title' data-ar='أحدث الألعاب' data-en='Latest games'>أحدث الألعاب</h2></b:if>
+          <div expr:class='&quot;pg-grid&quot; + (data:newerPageUrl or data:blog.searchLabel or data:blog.searchQuery ? &quot;&quot; : &quot; first-page&quot;)'>
+<b:with value='data:posts any (p =&gt; p.labels any (l =&gt; l.name == &quot;ألعاب&quot;))' var='ok'>
+<b:with value='data:ok and !data:blog.searchLabel and !data:blog.searchQuery' var='filt'>
+            <b:loop values='data:posts' var='post'>
+<b:if cond='!data:filt or data:post.labels any (l =&gt; l.name == &quot;ألعاب&quot;)'>
+              <a class='pg-card' expr:href='data:post.url'>
+                <figure>
+                  <b:if cond='data:post.featuredImage'><img expr:alt='data:post.title' expr:src='data:post.featuredImage' loading='lazy'/></b:if>
+                  <b:if cond='data:post.labels'><b:loop values='data:post.labels' var='label' index='li'><b:if cond='data:li == 0'><span class='tag'><data:label.name/></span></b:if></b:loop></b:if>
+                  <span class='play'></span>
+                </figure>
+                <div class='body'>
+                  <h3><data:post.title/></h3>
+                  <p><data:post.snippets.short/></p>
+                  <div class='meta'><b>★ 4.<span>8</span></b><span class='go' data-ar='العب الآن' data-en='Play now'>العب الآن</span></div>
+                </div>
+              </a>
+</b:if>
+            </b:loop>
+</b:with>
+</b:with>
+          </div>
+          <b:include name='pager'/>
+        </b:if>
+      </b:includable>
+      <b:includable id='pager'>
+        <div class='pager'>
+          <b:if cond='data:newerPageUrl'><a expr:href='data:newerPageUrl' rel='prev'><span data-ar='الأحدث' data-en='Newer'>الأحدث</span></a></b:if>
+          <b:if cond='data:olderPageUrl'><a expr:href='data:olderPageUrl' rel='next'><span data-ar='أقدم' data-en='Older'>أقدم</span></a></b:if>
+        </div>
+      </b:includable>
+    </b:widget>
+  </b:section>
+  </main>
+</div>
+
+<footer class='pg-foot'>
+  <div class='pg-wrap'>
+    <div class='pg-fb'>
+      <svg viewBox='0 0 512 512' aria-hidden='true'><rect x='16' y='16' width='480' height='480' rx='132' fill='none' stroke='#7c5cff' stroke-width='26'/><path d='M314 150 L314 362 L202 256 Z' fill='#22d3ee'/></svg>
+      <span>© <span class='js-year'></span> <data:blog.title/></span>
+    </div>
+    <b:section class='pg-pages' id='footer-1' maxwidgets='1' showaddelement='no'>
+      <b:widget id='PageList1' locked='false' title='' type='PageList'/>
+    </b:section>
+    <a expr:href='data:blog.homepageUrl + &quot;sitemap.xml&quot;'><span data-ar='خريطة الموقع' data-en='Sitemap'>خريطة الموقع</span></a>
+    <b:section class='attribution' id='attribution' maxwidgets='1' showaddelement='no'>
+      <b:widget id='Attribution1' locked='false' title='' type='Attribution'/>
+    </b:section>
+  </div>
+</footer>
+<nav class='pg-tab'>
+  <a expr:href='data:blog.homepageUrl'><b>⌂</b><span data-ar='الرئيسية' data-en='Home'>الرئيسية</span></a>
+  <a href='#' id='pgSearchTab'><b>⌕</b><span data-ar='بحث' data-en='Search'>بحث</span></a>
+  <a href='#' id='pgTop'><b>↑</b><span data-ar='للأعلى' data-en='Top'>للأعلى</span></a>
+</nav>
+
+<script>//<![CDATA[
+(function(){
+  var d=document,root=d.documentElement,K='pixora-lang';
+  function setLang(l){
+    root.setAttribute('lang',l);root.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var e=d.querySelectorAll('[data-ar]');
+    for(var i=0;i<e.length;i++){e[i].textContent=e[i].getAttribute('data-'+l)||e[i].textContent;}
+    var p=d.querySelector('[data-ph-ar]');if(p)p.placeholder=p.getAttribute('data-ph-'+l);
+    var b=d.querySelectorAll('.pg-lang button');
+    for(var j=0;j<b.length;j++){b[j].setAttribute('aria-pressed',b[j].getAttribute('data-lang')===l?'true':'false');}
+    try{localStorage.setItem(K,l);}catch(x){}
+  }
+  var s='ar';try{s=localStorage.getItem(K)||'ar';}catch(x){}
+  setLang(s);
+  var bs=d.querySelectorAll('.pg-lang button');
+  for(var n=0;n<bs.length;n++){bs[n].addEventListener('click',function(){setLang(this.getAttribute('data-lang'));});}
+  var y=d.querySelector('.js-year');if(y)y.textContent=new Date().getFullYear();
+  var st=d.getElementById('pgSearchTab');if(st)st.addEventListener('click',function(e){e.preventDefault();window.scrollTo(0,0);d.querySelector('.pg-search input').focus();});
+  var tp=d.getElementById('pgTop');if(tp)tp.addEventListener('click',function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});});
+  function ld(o){var s=d.createElement('script');s.type='application/ld+json';s.text=JSON.stringify(o);d.head.appendChild(s);}
+  var home=location.origin+'/';
+  ld({'@context':'https://schema.org','@type':'WebSite',name:d.title,url:home,potentialAction:{'@type':'SearchAction',target:home+'search?q={q}','query-input':'required name=q'}});
+  var art=d.querySelector('.pg-game');
+  if(art){
+    var stage=d.querySelector('.pg-stage'),fr=d.querySelector('.post-body iframe');
+    if(!fr&&stage)stage.classList.add('nofr');else if(stage)stage.classList.remove('nofr');
+    var lab=art.getAttribute('data-label'),h1=d.querySelector('.pg-game h1').textContent;
+    var img=d.querySelector('.pg-poster');
+    var items=[{'@type':'ListItem',position:1,name:'Home',item:home}];
+    if(lab)items.push({'@type':'ListItem',position:2,name:lab,item:home+'search/label/'+encodeURIComponent(lab)});
+    items.push({'@type':'ListItem',position:items.length+1,name:h1,item:location.href});
+    ld({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:items});
+    ld({'@context':'https://schema.org','@type':'VideoGame',name:h1,url:location.href,genre:lab||undefined,image:img?img.src:undefined,inLanguage:root.lang});
+    var fb=d.getElementById('pgFull');
+    if(fb)fb.addEventListener('click',function(){var t=fr||stage;if(t.requestFullscreen)t.requestFullscreen();else if(t.webkitRequestFullscreen)t.webkitRequestFullscreen();});
+    var sb=d.getElementById('pgShare');
+    if(sb)sb.addEventListener('click',function(){if(navigator.share){navigator.share({title:h1,url:location.href});}else if(navigator.clipboard){navigator.clipboard.writeText(location.href);sb.textContent='✓';}});
+    if(lab){
+      fetch('/feeds/posts/default/-/'+encodeURIComponent(lab)+'?alt=json&max-results=9').then(function(r){return r.json();}).then(function(j){
+        var es=(j.feed&&j.feed.entry)||[],h='';
+        for(var i=0;i<es.length&&i<8;i++){
+          var e=es[i],u='';for(var k=0;k<e.link.length;k++){if(e.link[k].rel==='alternate')u=e.link[k].href;}
+          if(u===location.href)continue;
+          var t=e.title.$t,im=e['media$thumbnail']?e['media$thumbnail'].url.replace(/\/s\d+(-c)?\//,'/w400-h300-c/'):'';
+          h+='<a class="pg-card" href="'+u+'"><figure>'+(im?'<img loading="lazy" alt="" src="'+im+'"/>':'')+'<span class="play"></span></figure><div class="body"><h3>'+t.replace(/</g,'&lt;')+'</h3></div></a>';
+        }
+        var box=d.getElementById('pg-related');if(box&&h)box.innerHTML='<div class="pg-grid">'+h+'</div>';
+      }).catch(function(){});
+    }
+  }
+})();
+//]]></script>
+</body>
+</html>
