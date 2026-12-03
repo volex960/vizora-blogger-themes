@@ -1,1 +1,46 @@
 # VIZORA Blogger themes
+
+Original Blogger themes built from scratch for Arabic-first sites: a magazine/news theme, an arcade/games theme, and a portfolio theme. Every theme is a single `.xml` file you import into Blogger. No build step, no framework, no jQuery.
+
+Built by [VIZORA Creative Media](https://vizora.surge.sh/) · [@ahmed_vizora](https://x.com/ahmed_vizora)
+
+| Theme | Use it for | Preview |
+|---|---|---|
+| **[Nashra / نشرة](nashra/)** | Magazine, news site, editorial blog | [demo](nashra/preview-home.html) |
+| **[Le3ba / لعبة](le3ba/)** | Arcade, browser games, game reviews | [demo](le3ba/preview-home.html) |
+| **[Wajha / واجهة](wajha/)** | Portfolio, studio, personal services | [demo](wajha/preview-home.html) |
+
+## What every theme has
+
+- **Arabic RTL first.** Layout, type and spacing are built for Arabic. A one-tap switch turns the interface English (LTR) and remembers the choice.
+- **Real Blogger XML.** Layouts v3, custom `Blog` widget templates, editable sections and widgets. Imports into Blogger's theme editor with no errors.
+- **Fast on a phone.** No framework, no jQuery, system-safe fonts plus two Google Fonts families, lazy-loaded images, CSS-only where CSS is enough. Layout checked at 390px.
+- **Finished details.** Sticky navigation, mobile drawer, search, thumbnails on list pages, share buttons, styled comments, 404 handling, `prefers-reduced-motion` support.
+- **SEO basics.** Canonical link, meta description passthrough, `all-head-content`, semantic headings, article schema attributes on posts.
+
+## Install (2 minutes)
+
+1. In Blogger, open **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Backup**.
+2. Click **تحميل / Upload**, pick the theme's `.xml` file, confirm.
+3. Open **التنسيق / Layout** and fill the widgets: header title, pages menu, sidebar (popular posts, labels), footer links.
+4. Set the blog language to Arabic in **الإعدادات / Settings → اللغة** so `dir="rtl"` is correct on first load.
+
+The AR/EN switch and the dark-mode switch (Nashra, Wajha) are in the top bar; both remember the visitor's choice in `localStorage`.
+
+## Repo layout
+
+```
+nashra/   nashra.xml  + README, previews, screenshots
+le3ba/    le3ba.xml   + README, previews, screenshots
+wajha/    wajha.xml   + README, previews, screenshots
+```
+
+Each folder has `preview-home.html` and `preview-post.html`: static renders of the theme with sample content, so you can look at the design without touching a blog.
+
+## Licence
+
+Free to use and modify on your own sites and your clients' sites. Do not resell or redistribute the theme files as your own template. See [LICENSE](LICENSE).
+
+## Roadmap
+
+Blog (long-form reading), news (dense front page), and a second arcade layout with a game detail page template. Issues and requests welcome.
