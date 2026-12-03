@@ -11,6 +11,16 @@ Built by [VIZORA Creative Media](https://vizora.surge.sh/) · [@ahmed_vizora](ht
 | **[Wajha / واجهة](wajha/)** | Portfolio, studio, personal services | [demo](wajha/preview-home.html) |
 | **[Barq / برق](barq/)** | Product landing page, digital product sales | [screens](barq/desktop-top.png) |
 | **[PIXORA / بيكسورا](pixora/)** | Browser-games site, arcade, game reviews | [screens](pixora/desktop-top.png) |
+| **[Sahifa / صحيفة](sahifa/)** | Newspaper front page, daily news | [screens](sahifa/desktop-top.png) |
+| **[Shifra / شيفرة](shifra/)** | Developer blog, tutorials, tech articles | [screens](shifra/desktop-top.png) |
+| **[Matbakh / مطبخ](matbakh/)** | Recipes and food blog | [screens](matbakh/desktop-top.png) |
+| **[Rehla / رحلة](rehla/)** | Travel, destinations, photo stories | [screens](rehla/desktop-top.png) |
+| **[Khazana / خزانة](khazana/)** | Fashion, style lookbook | [screens](khazana/desktop-top.png) |
+| **[Mal3ab / ملعب](mal3ab/)** | Sports news, results, match reports | [screens](mal3ab/desktop-top.png) |
+| **[Marah / مرح](marah/)** | Kids, family, parenting blog | [screens](marah/desktop-top.png) |
+| **[Gamer / غيمر](gamer/)** | Game reviews and esports | [screens](gamer/desktop-top.png) |
+| **[Yawmiyat / يوميات](yawmiyat/)** | Personal journal, notes, diary | [screens](yawmiyat/desktop-top.png) |
+| **[Souq / سوق](souq/)** | Product catalogue, shop, affiliate | [screens](souq/desktop-top.png) |
 
 ## What every theme has
 
@@ -37,6 +47,8 @@ le3ba/    le3ba.xml   + README, previews, screenshots
 wajha/    wajha.xml   + README, previews, screenshots
 barq/     barq.xml    + README, screenshots
 pixora/   pixora.xml  + README, screenshots
+sahifa/ shifra/ matbakh/ rehla/ khazana/ mal3ab/ marah/ gamer/ yawmiyat/ souq/
+          one folder per niche theme: XML + README + screenshots
 ```
 
 Each folder has `preview-home.html` and `preview-post.html`: static renders of the theme with sample content, so you can look at the design without touching a blog.
