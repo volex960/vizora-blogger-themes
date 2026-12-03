@@ -49,3 +49,5 @@ The home page shows only posts carrying the label **أخبار** (news). Label p
 
 ## Preview (live Blogger render)
 Captured from this theme imported into a real Blogger blog: `screenshot-home-desktop.png`, `screenshot-cta-desktop.png` (end-of-page call to action) `screenshot-home-mobile.png` (390px) and `screenshot-cta-mobile.png`.
+
+> The "Powered by Blogger" attribution block is hidden with CSS (`.attribution`). Remove that rule if you want it back.

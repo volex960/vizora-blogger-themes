@@ -335,6 +335,42 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
   .pf-contact-in{flex-direction:column;align-items:flex-start}
 }
 .widget.PopularPosts:not(:has([role='feed']>*)){display:none}
+
+/* ===== polish ===== */
+.sidebar .BlogSearch form{display:flex;gap:8px;align-items:center}
+.sidebar .BlogSearch .search-input{flex:1;min-width:0}
+.sidebar .BlogSearch .search-input input{width:100%;height:40px;padding:0 14px;border:1px solid var(--line,#ccc);border-radius:99px;background:transparent;color:inherit;font:inherit;font-size:14px}
+.sidebar .BlogSearch .search-action{height:40px;padding:0 18px;border-radius:99px;border:0;background:var(--accent,var(--cyan,#2563eb));color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.site-footer .cols>div:has(.PopularPosts):not(:has([role='feed']>*)){display:none}
+.attribution,.widget.Attribution{display:none!important}
+.BlogArchive .post-count{display:inline-block;unicode-bidi:isolate;direction:ltr;margin-inline-start:10px;padding:0 9px;border-radius:99px;background:var(--paper-2,#eee);font-size:12px;line-height:20px;font-weight:700}
+.BlogArchive ul{list-style:none;margin:0;padding:0}
+.footer-links .widget>h2,.footer-links .widget>h3,.footer-links .widget .title{display:none}
+.footer-bottom{align-items:center}
+.sidebar{display:grid;gap:22px;align-content:start}
+.sidebar .widget{margin:0}
+.sidebar .widget.Label ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.sidebar .widget.Label li{padding:0;border:0}
+.sidebar .widget.Label li a{display:inline-block;padding:5px 14px;border-radius:99px;border:1px solid var(--line);font-size:13.5px}
+
+.pf-hero{position:relative;overflow:hidden;background:radial-gradient(60% 80% at 85% 0%,var(--accent-soft),transparent 70%),radial-gradient(50% 70% at 5% 100%,var(--paper-2),transparent 70%),var(--paper)}
+.pf-stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin:44px 0 0;padding:26px 0 0;border-top:1px solid var(--line);list-style:none}
+.pf-stats li{display:grid;gap:2px}
+.pf-stats b{font-family:var(--font-head);font-size:clamp(26px,4vw,38px);font-weight:800;line-height:1;color:var(--ink)}
+.pf-stats span{font-size:13.5px;color:var(--muted)}
+.pf-chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+.pf-chips li{padding:6px 15px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:13.5px;font-weight:700;color:var(--ink-soft)}
+/*wajha-strip*/
+.pf-foot-strip .BlogSearch form{display:flex;gap:8px;align-items:center}
+.pf-foot-strip .BlogSearch .search-input{flex:1;min-width:0}
+.pf-foot-strip .BlogSearch .search-input input{width:100%;height:40px;padding:0 14px;border:1px solid var(--line,#ccc);border-radius:99px;background:transparent;color:inherit;font:inherit;font-size:14px}
+.pf-foot-strip .BlogSearch .search-action{height:40px;padding:0 18px;border-radius:99px;border:0;background:var(--accent,var(--cyan,#2563eb));color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.pf-foot-strip .widget{margin:0}
+.pf-foot-strip .widget.Label ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.pf-foot-strip .widget.Label li{padding:0;border:0}
+.pf-foot-strip .widget.Label li a{display:inline-block;padding:5px 14px;border-radius:99px;border:1px solid var(--line);font-size:13.5px}
+.pf-foot-strip .wrap>div,.pf-widgets{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px 40px}
+.pf-foot-strip .widget.Label ul{gap:8px}
 ]]></b:skin>
 </head>
 <body class='nashra'>
@@ -399,6 +435,17 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
         <a class='pf-btn' href='#work'><span data-ar='شوف الشغل' data-en='See the work'>شوف الشغل</span></a>
         <a class='pf-btn pf-btn--ghost' expr:href='data:blog.homepageUrl + &quot;p/contact.html&quot;'><span data-ar='كلّمني' data-en='Get in touch'>كلّمني</span></a>
       </div>
+      <ul class='pf-chips'>
+        <li data-ar='قوالب بلوجر' data-en='Blogger themes'>قوالب بلوجر</li>
+        <li data-ar='مواقع شركات' data-en='Company sites'>مواقع شركات</li>
+        <li data-ar='متاجر إلكترونية' data-en='Online stores'>متاجر إلكترونية</li>
+        <li data-ar='هوية بصرية' data-en='Brand identity'>هوية بصرية</li>
+      </ul>
+      <ul class='pf-stats'>
+        <li><b>40+</b><span data-ar='مشروع منفّذ' data-en='Projects shipped'>مشروع منفّذ</span></li>
+        <li><b>6</b><span data-ar='سنوات خبرة' data-en='Years of experience'>سنوات خبرة</span></li>
+        <li><b>&lt; 2s</b><span data-ar='زمن تحميل الصفحة' data-en='Page load time'>زمن تحميل الصفحة</span></li>
+      </ul>
     </div>
   </section>
 
@@ -523,7 +570,7 @@ html[dir='rtl'] .drawer{transform:translateX(-110%)}
     <div class='cols'>
       <div>
         <div class='footer-brand'>
-          <div class='brand-mark'>ن</div>
+          <div class='brand-mark'>و</div>
           <strong><data:blog.title/></strong>
         </div>
         <p data-ar='تصميم وتطوير مواقع عربية. القاهرة، وأشتغل مع أي مكان.' data-en='Arabic web design and build. Cairo, working anywhere.'>تصميم وتطوير مواقع عربية. القاهرة، وأشتغل مع أي مكان.</p>
