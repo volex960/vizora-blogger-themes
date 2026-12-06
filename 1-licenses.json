@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-06T16:19:59Z",
+  "serials": [
+    {
+      "serial_hash": "a7fe9d947fd7aa47d24aeef72013e029f756721f7b76e57dd6fb130ee37695b3",
+      "status": "active",
+      "created": "2026-12-06T16:19:59Z",
+      "email": "buyer@mail.com",
+      "device": "DEVICE-A",
+      "activated": "2026-12-06T16:19:59Z"
+    },
+    {
+      "serial_hash": "36e80e98bf97e5fab2ed4a32e6e4c2978aff54b6908c1951b6e89b7aa74da060",
+      "status": "unused",
+      "created": "2026-12-06T16:19:59Z"
+    },
+    {
+      "serial_hash": "c71278bec72ca8d1329f61005f74770c0c6a1a1353eb3522f395511d37217099",
+      "status": "unused",
+      "created": "2026-12-06T16:19:59Z"
+    }
+  ],
+  "tokens": [
+    {
+      "token_hash": "2c074573fb6ab61c28615f3edfdaf790fdf7161a392ceea1e247882376d7e0d0",
+      "service": "leads",
+      "email": "buyer@mail.com",
+      "serial_hash": "a7fe9d947fd7aa47d24aeef72013e029f756721f7b76e57dd6fb130ee37695b3",
+      "status": "active",
+      "created": "2026-12-06T16:19:59Z"
+    }
+  ]
+}
