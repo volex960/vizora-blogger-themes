@@ -21,7 +21,7 @@ A newspaper front page, not a card grid: hairline rules, a heavy top rule over e
 | ![desktop](desktop-top.png) | ![mobile](mobile-top-390.png) |
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `sahifa.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `الأقسام` label widget, and the footer pages.
 4. Long headlines are fine: the lead story clamps to three lines and the columns to two.

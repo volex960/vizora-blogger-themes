@@ -8,7 +8,7 @@ Layout: sticky nav, purple hero, one white card (about, spec list, feature grid,
 ![390px](mobile-top-390.png)
 
 ## Install
-1. Blogger > Theme > the arrow next to Customize > Restore > upload `barq.xml`.
+1. Blogger > Theme > the arrow next to Customize > Restore > upload the theme file (delivered after purchase).
 2. Label the posts you want in the updates list `تحديثات`. If no post has that label, all posts show.
 3. Edit the sample text (title, specs, buy links) in the theme HTML: Theme > Edit HTML. Search for `عن المنتج`, `bq-buy` and `bq-price`.
 

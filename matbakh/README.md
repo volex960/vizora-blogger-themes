@@ -21,7 +21,7 @@ A recipe blog: warm paper background, big rounded cards, a time chip on every ca
 | ![desktop](desktop-top.png) | ![mobile](mobile-top-390.png) |
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `matbakh.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `المطبخ` label widget, and the footer pages.
 4. Write recipes as normal posts. Put the ingredients in a bullet list and the steps in a numbered list; the theme numbers the steps for you.

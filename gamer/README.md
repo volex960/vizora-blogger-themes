@@ -21,7 +21,7 @@ An esports review theme in light mode, deliberately different from a dark arcade
 | ![desktop](desktop-top.png) | ![mobile](mobile-top-390.png) |
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `gamer.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `الأقسام` label widget, and the footer pages.
 4. Use a 16:9 screenshot or key art as the featured image; the grid crops to that ratio.

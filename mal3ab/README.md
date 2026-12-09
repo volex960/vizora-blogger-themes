@@ -21,7 +21,7 @@ A sports desk: navy background, electric lime accent, a lime edge on every resul
 | ![desktop](desktop-top.png) | ![mobile](mobile-top-390.png) |
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `mal3ab.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `الرياضات` label widget, and the footer pages.
 4. Use short, uppercase-friendly headlines. A match report works well as a post with a table of the result.

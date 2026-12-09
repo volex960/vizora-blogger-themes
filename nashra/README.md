@@ -19,7 +19,7 @@ A light, editorial theme for a news site or a magazine blog. Big featured story 
 
 ## Install
 
-1. Blogger → **المظهر** → arrow next to **تخصيص** → **استعادة** → **تحميل** → `nashra.xml`.
+1. Blogger → **المظهر** → arrow next to **تخصيص** → **استعادة** → **تحميل** → the theme file (delivered after purchase).
 2. **التنسيق** → add your pages to the menu widget, and put **المشاركات الشائعة (Popular posts)** and **التسميات (Labels)** in the sidebar.
 3. Settings → Language → Arabic.
 
@@ -45,7 +45,7 @@ Free for your own sites and client work. Please don't resell the file as a templ
 
 ## Home page category (label)
 
-The home page shows only posts carrying the label **أخبار** (news). Label pages and search results are never filtered. If no post has that label yet, the home page falls back to showing all posts, so a new blog is never empty. To change the category, edit the label name in the `any (l => l.name == "أخبار")` condition in `nashra.xml`.
+The home page shows only posts carrying the label **أخبار** (news). Label pages and search results are never filtered. If no post has that label yet, the home page falls back to showing all posts, so a new blog is never empty. To change the category, edit the label name in the `any (l => l.name == "أخبار")` condition in the theme file (delivered after purchase).
 
 ## Preview (live Blogger render)
 Captured from this theme imported into a real Blogger blog: `screenshot-home-desktop.png`, `screenshot-cta-desktop.png` (end-of-page call to action) `screenshot-home-mobile.png` (390px) and `screenshot-cta-mobile.png`.

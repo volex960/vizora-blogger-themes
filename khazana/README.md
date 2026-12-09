@@ -21,7 +21,7 @@ A lookbook: near-white paper, wide letterspaced titles, tall 3:4 photos with no 
 | ![desktop](desktop-top.png) | ![mobile](mobile-top-390.png) |
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `khazana.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `التصنيفات` label widget, and the footer pages.
 4. Use a portrait photo as the featured image for every look. Titles of 3-6 words read best on the banner.

@@ -19,7 +19,7 @@ A dark, neon theme for a browser-games portal or a gaming blog. Built so a game 
 
 ## Install
 
-1. Blogger → **المظهر** → **استعادة** → **تحميل** → `le3ba.xml`.
+1. Blogger → **المظهر** → **استعادة** → **تحميل** → the theme file (delivered after purchase).
 2. **التنسيق** → add categories to the menu widget (they render as chips), and **المشاركات الشائعة** + **التسميات** in the sidebar.
 3. Settings → Language → Arabic.
 
@@ -40,7 +40,7 @@ Free for your own sites and client work. Please don't resell the file as a templ
 
 ## Home page category (label)
 
-The home page shows only posts carrying the label **ألعاب** (games). Label pages and search results are never filtered. If no post has that label yet, the home page falls back to showing all posts, so a new blog is never empty. To change the category, edit the label name in the `any (l => l.name == "ألعاب")` condition in `le3ba.xml`.
+The home page shows only posts carrying the label **ألعاب** (games). Label pages and search results are never filtered. If no post has that label yet, the home page falls back to showing all posts, so a new blog is never empty. To change the category, edit the label name in the `any (l => l.name == "ألعاب")` condition in the theme file (delivered after purchase).
 
 ## Preview (live Blogger render)
 Captured from this theme imported into a real Blogger blog: `screenshot-home-desktop.png`, `screenshot-cta-desktop.png` (end-of-page call to action) `screenshot-home-mobile.png` (390px) and `screenshot-cta-mobile.png`.

@@ -1,6 +1,6 @@
 # VIZORA Blogger themes
 
-Original Blogger themes built from scratch for Arabic-first sites: magazine/news, arcade games, portfolio, product landing, and an arcade theme for a browser-games site. Every theme is a single `.xml` file you import into Blogger. No build step, no framework, no jQuery.
+Original Blogger themes built from scratch for Arabic-first sites: magazine/news, arcade games, portfolio, product landing, and an arcade theme for a browser-games site. Every theme ships as a single XML file you import into Blogger. The XML files are delivered after purchase (see the store link above), not stored in this repo. No build step, no framework, no jQuery.
 
 Store (prices in EGP): https://volex960.github.io/vizora-blogger-themes/
 
@@ -44,7 +44,7 @@ The AR/EN switch and the dark-mode switch (Nashra, Wajha) are in the top bar; bo
 ## Repo layout
 
 ```
-nashra/   nashra.xml  + README, previews, screenshots
+nashra/   (XML delivered after purchase)  + README, previews, screenshots
 le3ba/    le3ba.xml   + README, previews, screenshots
 wajha/    wajha.xml   + README, previews, screenshots
 barq/     barq.xml    + README, screenshots

@@ -21,7 +21,7 @@ A travel theme built around photos: tall image cards with a gradient scrim, the 
 | ![desktop](desktop-top.png) | ![mobile](mobile-top-390.png) |
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `rehla.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `الوجهات` label widget, and the footer pages.
 4. Give every post a strong landscape photo as its featured image. The title sits on the photo, so short titles read best.

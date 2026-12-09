@@ -18,10 +18,10 @@ A dark arcade theme for a browser-games site: neon violet-to-cyan gradients, a b
 
 ## What ships
 
-`pixora.xml` only. **No games are included.** The theme is the frame; each game is a normal blog post that holds its embed code. That keeps the theme free of any third-party game catalogue and keeps you clear of other people's licensing.
+the theme file (delivered after purchase) only. **No games are included.** The theme is the frame; each game is a normal blog post that holds its embed code. That keeps the theme free of any third-party game catalogue and keeps you clear of other people's licensing.
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `pixora.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `الأقسام` label widget, and the footer.
 4. Write a game post: title, a poster image, and the game's embed code in the HTML view of the post. Label it with its category (`ألعاب`, `سباقات`, …). The home page shows every post; the label pages filter.

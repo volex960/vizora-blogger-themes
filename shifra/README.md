@@ -21,7 +21,7 @@ A developer blog: a numbered list of posts instead of cards, mono labels, one gr
 | ![desktop](desktop-top.png) | ![mobile](mobile-top-390.png) |
 
 ## Install
-1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload `shifra.xml`.
+1. Blogger → **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Restore** → upload the theme file (delivered after purchase).
 2. Settings → Language → Arabic, so the page starts RTL.
 3. Layout: fill the header (blog title), the `المواضيع` label widget, and the footer pages.
 4. Paste code inside <pre> blocks in the HTML view of a post; the theme keeps them LTR and scrollable.
