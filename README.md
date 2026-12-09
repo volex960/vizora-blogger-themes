@@ -2,6 +2,8 @@
 
 Original Blogger themes built from scratch for Arabic-first sites: magazine/news, arcade games, portfolio, product landing, and an arcade theme for a browser-games site. Every theme is a single `.xml` file you import into Blogger. No build step, no framework, no jQuery.
 
+Store (prices in EGP): https://volex960.github.io/vizora-blogger-themes/
+
 Built by [VIZORA Creative Media](https://vizora.surge.sh/) · [@ahmed_vizora](https://x.com/ahmed_vizora)
 
 | Theme | Use it for | Preview |
