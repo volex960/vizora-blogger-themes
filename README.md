@@ -35,7 +35,7 @@ Built by [VIZORA Creative Media](https://vizora.surge.sh/) · [@ahmed_vizora](ht
 ## Install (2 minutes)
 
 1. In Blogger, open **المظهر / Theme** → the arrow next to **تخصيص** → **استعادة / Backup**.
-2. Click **تحميل / Upload**, pick the theme's `.xml` file, confirm.
+2. Click **تحميل / Upload**, pick the theme's XML file (delivered after purchase), confirm.
 3. Open **التنسيق / Layout** and fill the widgets: header title, pages menu, sidebar (popular posts, labels), footer links.
 4. Set the blog language to Arabic in **الإعدادات / Settings → اللغة** so `dir="rtl"` is correct on first load.
 
